@@ -65,10 +65,10 @@
       "buy_eur": 11.414245,
       "value_eur": 1000.0,
       "current_price_eur": 11.414245,
-      "current_price_local": 50.9,
+      "current_price_local": 50.900002,
       "currency": "PLN",
-      "return_pct": -0.0,
-      "status": "GROEN"
+      "return_pct": 3e-08,
+      "status": "BLAUW_GEEL"
     },
     {
       "ticker": "BCRX",
@@ -195,9 +195,9 @@
       "buy_eur": 31.085282,
       "value_eur": 1000.0,
       "current_price_eur": 31.085282,
-      "current_price_local": 232.3,
+      "current_price_local": 232.300003,
       "currency": "DKK",
-      "return_pct": -0.0,
+      "return_pct": 1e-08,
       "status": "GROEN"
     }
   ],
