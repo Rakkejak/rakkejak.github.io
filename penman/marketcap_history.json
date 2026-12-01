@@ -5985,7 +5985,7 @@
     "date": "2026-12-01",
     "ticker": "1INN.DE",
     "quote_currency": "EUR",
-    "marketcap_raw": 469500000.0
+    "marketcap_raw": 473500000.0
   },
   {
     "date": "2026-12-01",
@@ -6105,13 +6105,13 @@
     "date": "2026-12-01",
     "ticker": "ASML.AS",
     "quote_currency": "EUR",
-    "marketcap_raw": 467434635264.0
+    "marketcap_raw": 465970036736.0
   },
   {
     "date": "2026-12-01",
     "ticker": "ATR.WA",
     "quote_currency": "PLN",
-    "marketcap_raw": 490117184.0
+    "marketcap_raw": 484579136.0
   },
   {
     "date": "2026-12-01",
@@ -6177,7 +6177,7 @@
     "date": "2026-12-01",
     "ticker": "EXA.PA",
     "quote_currency": "EUR",
-    "marketcap_raw": 2151537152.0
+    "marketcap_raw": 2149840128.0
   },
   {
     "date": "2026-12-01",
@@ -6243,7 +6243,7 @@
     "date": "2026-12-01",
     "ticker": "HACK.ST",
     "quote_currency": "SEK",
-    "marketcap_raw": 17684336640.0
+    "marketcap_raw": 17727715328.0
   },
   {
     "date": "2026-12-01",
@@ -6339,7 +6339,7 @@
     "date": "2026-12-01",
     "ticker": "NEM.DE",
     "quote_currency": "EUR",
-    "marketcap_raw": 6184531968.0
+    "marketcap_raw": 6207629824.0
   },
   {
     "date": "2026-12-01",
@@ -6357,7 +6357,7 @@
     "date": "2026-12-01",
     "ticker": "NWG.WA",
     "quote_currency": "PLN",
-    "marketcap_raw": 3721499904.0
+    "marketcap_raw": 3712499968.0
   },
   {
     "date": "2026-12-01",
@@ -6399,7 +6399,7 @@
     "date": "2026-12-01",
     "ticker": "RHM.DE",
     "quote_currency": "EUR",
-    "marketcap_raw": 35766407168.0
+    "marketcap_raw": 35771072512.0
   },
   {
     "date": "2026-12-01",
@@ -6411,7 +6411,7 @@
     "date": "2026-12-01",
     "ticker": "SECT-B.ST",
     "quote_currency": "SEK",
-    "marketcap_raw": 77490864128.0
+    "marketcap_raw": 77683531776.0
   },
   {
     "date": "2026-12-01",
@@ -6423,7 +6423,7 @@
     "date": "2026-12-01",
     "ticker": "SENSO.HE",
     "quote_currency": "EUR",
-    "marketcap_raw": 2028268160.0
+    "marketcap_raw": 2036069248.0
   },
   {
     "date": "2026-12-01",
@@ -6483,7 +6483,7 @@
     "date": "2026-12-01",
     "ticker": "TASE.TA",
     "quote_currency": "ILA",
-    "marketcap_raw": 12730125312.0
+    "marketcap_raw": 12711581696.0
   },
   {
     "date": "2026-12-01",
@@ -6495,13 +6495,13 @@
     "date": "2026-12-01",
     "ticker": "THEON.AS",
     "quote_currency": "EUR",
-    "marketcap_raw": 2253258752.0
+    "marketcap_raw": 2251706880.0
   },
   {
     "date": "2026-12-01",
     "ticker": "TPRO.MI",
     "quote_currency": "EUR",
-    "marketcap_raw": 12255712256.0
+    "marketcap_raw": 12191681536.0
   },
   {
     "date": "2026-12-01",
@@ -6537,7 +6537,7 @@
     "date": "2026-12-01",
     "ticker": "VYT.MC",
     "quote_currency": "EUR",
-    "marketcap_raw": 97814848.0
+    "marketcap_raw": 98567272.0
   },
   {
     "date": "2026-12-01",
@@ -6549,6 +6549,6 @@
     "date": "2026-12-01",
     "ticker": "ZEAL.CO",
     "quote_currency": "DKK",
-    "marketcap_raw": 15401979904.0
+    "marketcap_raw": 15441778688.0
   }
 ]
