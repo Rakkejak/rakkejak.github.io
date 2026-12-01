@@ -2,15 +2,15 @@
   "asof": "2026-11-30",
   "name": "Rakkejak Fund",
   "summary": {
-    "invested_eur": 9000.0,
-    "value_eur": 9000.0,
-    "equity_eur": 9000.0,
+    "invested_eur": 14000.0,
+    "value_eur": 14000.0,
+    "equity_eur": 14000.0,
     "cash_eur": 0.0,
     "return_pct": 0.0,
     "twr_pct": 0.0,
     "xirr_pct": null,
-    "sp500_value_eur": 9000.0,
-    "world_value_eur": 9000.0,
+    "sp500_value_eur": 14000.0,
+    "world_value_eur": 14000.0,
     "sp500_twr_pct": 0.0,
     "world_twr_pct": 0.0,
     "dividends_eur": 0.0,
@@ -18,6 +18,19 @@
     "realized_gain_eur": 0.0
   },
   "positions": [
+    {
+      "ticker": "1INN.DE",
+      "company": "Innoscripta",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 41.0,
+      "value_eur": 1000.0,
+      "current_price_eur": 41.0,
+      "current_price_local": 41.0,
+      "currency": "EUR",
+      "return_pct": -0.0,
+      "status": "GROEN"
+    },
     {
       "ticker": "2767.T",
       "company": "Tsuburaya Fields Holdings",
@@ -45,6 +58,19 @@
       "status": "GROEN"
     },
     {
+      "ticker": "ATR.WA",
+      "company": "Atrem",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 11.414245,
+      "value_eur": 1000.0,
+      "current_price_eur": 11.414245,
+      "current_price_local": 50.9,
+      "currency": "PLN",
+      "return_pct": -0.0,
+      "status": "GROEN"
+    },
+    {
       "ticker": "BCRX",
       "company": "BioCryst Pharmaceuticals",
       "date": "2026-11-30",
@@ -54,6 +80,19 @@
       "current_price_eur": 6.896386,
       "current_price_local": 7.54,
       "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "DELIA.OL",
+      "company": "Dellia Group",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 1.67876,
+      "value_eur": 1000.0,
+      "current_price_eur": 1.67876,
+      "current_price_local": 18.0,
+      "currency": "NOK",
       "return_pct": 0.0,
       "status": "GROEN"
     },
@@ -97,6 +136,19 @@
       "status": "GROEN"
     },
     {
+      "ticker": "NWG.WA",
+      "company": "Newag",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 17.939874,
+      "value_eur": 1000.0,
+      "current_price_eur": 17.939874,
+      "current_price_local": 80.0,
+      "currency": "PLN",
+      "return_pct": -0.0,
+      "status": "GROEN"
+    },
+    {
       "ticker": "SANM",
       "company": "Sanmina Corporation",
       "date": "2026-11-30",
@@ -134,6 +186,19 @@
       "currency": "USD",
       "return_pct": 0.0,
       "status": "GROEN"
+    },
+    {
+      "ticker": "ZEAL.CO",
+      "company": "Zealand Pharma",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 31.085282,
+      "value_eur": 1000.0,
+      "current_price_eur": 31.085282,
+      "current_price_local": 232.3,
+      "currency": "DKK",
+      "return_pct": -0.0,
+      "status": "GROEN"
     }
   ],
   "curves": [
@@ -145,71 +210,6 @@
     }
   ],
   "pending_orders": [
-    {
-      "id": "BUY-2026-11-27-1INN.DE",
-      "ticker": "1INN.DE",
-      "company": "Innoscripta",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - 1INN 2025*.numbers",
-        "last_reviewed_oi": 63.480000000000004
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-ATR.WA",
-      "ticker": "ATR.WA",
-      "company": "Atrem",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - ATR 2025*.numbers",
-        "last_reviewed_oi": 45.0
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-DELIA.OL",
-      "ticker": "DELIA.OL",
-      "company": "Dellia Group",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - DELIA 2025*.numbers",
-        "last_reviewed_oi": 93.26
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-NWG.WA",
-      "ticker": "NWG.WA",
-      "company": "Newag",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - NWG 2025*.numbers",
-        "last_reviewed_oi": 472.85
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-ZEAL.CO",
-      "ticker": "ZEAL.CO",
-      "company": "Zealand Pharma",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - ZEAL 2025*.numbers",
-        "last_reviewed_oi": 6917.1
-      }
-    },
     {
       "id": "BUY-2026-12-01-3798.T",
       "ticker": "3798.T",
@@ -225,6 +225,20 @@
     }
   ],
   "transactions": [
+    {
+      "id": "BUY-2026-11-27-1INN.DE",
+      "ticker": "1INN.DE",
+      "company": "Innoscripta",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 24.390243902,
+      "price_local": 41.0,
+      "currency": "EUR",
+      "fx_per_eur": 1.0,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
     {
       "id": "BUY-2026-11-27-2767.T",
       "ticker": "2767.T",
@@ -254,6 +268,20 @@
       "reason": ""
     },
     {
+      "id": "BUY-2026-11-27-ATR.WA",
+      "ticker": "ATR.WA",
+      "company": "Atrem",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 87.609825059,
+      "price_local": 50.9,
+      "currency": "PLN",
+      "fx_per_eur": 4.459340096,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
       "id": "BUY-2026-11-27-BCRX",
       "ticker": "BCRX",
       "company": "BioCryst Pharmaceuticals",
@@ -264,6 +292,20 @@
       "price_local": 7.539999962,
       "currency": "USD",
       "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-DELIA.OL",
+      "ticker": "DELIA.OL",
+      "company": "Dellia Group",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 595.677799649,
+      "price_local": 18.0,
+      "currency": "NOK",
+      "fx_per_eur": 10.722200394,
       "amount_eur": 1000.0,
       "reason": ""
     },
@@ -310,6 +352,20 @@
       "reason": ""
     },
     {
+      "id": "BUY-2026-11-27-NWG.WA",
+      "ticker": "NWG.WA",
+      "company": "Newag",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 55.741751194,
+      "price_local": 80.0,
+      "currency": "PLN",
+      "fx_per_eur": 4.459340096,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
       "id": "BUY-2026-11-27-SANM",
       "ticker": "SANM",
       "company": "Sanmina Corporation",
@@ -348,6 +404,20 @@
       "price_local": 89.830001831,
       "currency": "USD",
       "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-ZEAL.CO",
+      "ticker": "ZEAL.CO",
+      "company": "Zealand Pharma",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 32.169565372,
+      "price_local": 232.3,
+      "currency": "DKK",
+      "fx_per_eur": 7.472990036,
       "amount_eur": 1000.0,
       "reason": ""
     }
