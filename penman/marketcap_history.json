@@ -5968,5 +5968,587 @@
     "ticker": "ZEAL.CO",
     "quote_currency": "DKK",
     "marketcap_raw": 15660669952.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "000660.KS",
+    "quote_currency": "KRW",
+    "marketcap_raw": 888518406569984.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "005930.KS",
+    "quote_currency": "KRW",
+    "marketcap_raw": 1258104368922624.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "1INN.DE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 410000000.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "2222.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 427485724672.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "2330.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 59125794865152.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "2451.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 108470616064.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "2767.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 149776842752.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "3037.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 1283160539136.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "3798.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 26493552640.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "4431.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 56419266560.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "6223.TWO",
+    "quote_currency": "TWD",
+    "marketcap_raw": 465411244032.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "6531.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 93998022656.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "6857.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 20262233833472.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "688008.SS",
+    "quote_currency": "CNY",
+    "marketcap_raw": 185326485504.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "7747.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 1107198345216.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "8136.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 1237729673216.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "9418.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 332430966784.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ACAD",
+    "quote_currency": "USD",
+    "marketcap_raw": 3121291264.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ALAB",
+    "quote_currency": "USD",
+    "marketcap_raw": 38320971776.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ALNY",
+    "quote_currency": "USD",
+    "marketcap_raw": 21782267904.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "APH",
+    "quote_currency": "USD",
+    "marketcap_raw": 195763027968.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "APP",
+    "quote_currency": "USD",
+    "marketcap_raw": 135477600256.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ASML.AS",
+    "quote_currency": "EUR",
+    "marketcap_raw": 470980460544.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ATR.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 469811040.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "AVGO",
+    "quote_currency": "USD",
+    "marketcap_raw": 1548088115200.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "AVPT",
+    "quote_currency": "USD",
+    "marketcap_raw": 3712055040.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "BCRX",
+    "quote_currency": "USD",
+    "marketcap_raw": 1940036480.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "BONEX.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 22596573184.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "CLS.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 39802146816.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "CRDO",
+    "quote_currency": "USD",
+    "marketcap_raw": 22635048960.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "CVNA",
+    "quote_currency": "USD",
+    "marketcap_raw": 78320500736.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "DBO.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 206457712.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "DELIA.OL",
+    "quote_currency": "NOK",
+    "marketcap_raw": 830910080.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ELA",
+    "quote_currency": "USD",
+    "marketcap_raw": 323700512.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "EXA.PA",
+    "quote_currency": "EUR",
+    "marketcap_raw": 2149840128.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "EXPE",
+    "quote_currency": "USD",
+    "marketcap_raw": 29489428480.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "EXTR",
+    "quote_currency": "USD",
+    "marketcap_raw": 3466063360.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "FICO",
+    "quote_currency": "USD",
+    "marketcap_raw": 15120378880.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "FIX",
+    "quote_currency": "USD",
+    "marketcap_raw": 40339447808.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "FRAMERY.HE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 641835072.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "FTLF",
+    "quote_currency": "USD",
+    "marketcap_raw": 66300968.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "GCMG",
+    "quote_currency": "USD",
+    "marketcap_raw": 814067520.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "GEV",
+    "quote_currency": "USD",
+    "marketcap_raw": 205458227200.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "GME",
+    "quote_currency": "USD",
+    "marketcap_raw": 12900089856.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "GOOGL",
+    "quote_currency": "USD",
+    "marketcap_raw": 3628696862720.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "HACK.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 17366218752.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "HANZA.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 9687264256.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "HWM",
+    "quote_currency": "USD",
+    "marketcap_raw": 87998283776.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "INCY",
+    "quote_currency": "USD",
+    "marketcap_raw": 24596467712.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "INDXA.MC",
+    "quote_currency": "EUR",
+    "marketcap_raw": 242650816.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "INOD",
+    "quote_currency": "USD",
+    "marketcap_raw": 1112906496.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "KLAC",
+    "quote_currency": "USD",
+    "marketcap_raw": 190193434624.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "KNSA",
+    "quote_currency": "USD",
+    "marketcap_raw": 8030027776.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "LDB.MI",
+    "quote_currency": "EUR",
+    "marketcap_raw": 132994680.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "LIFX",
+    "quote_currency": "USD",
+    "marketcap_raw": 3289345536.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "LITE",
+    "quote_currency": "USD",
+    "marketcap_raw": 49943805952.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "LLY",
+    "quote_currency": "USD",
+    "marketcap_raw": 1241983614976.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "MAMA",
+    "quote_currency": "USD",
+    "marketcap_raw": 524279840.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "MOD",
+    "quote_currency": "USD",
+    "marketcap_raw": 7615671296.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "MTSI",
+    "quote_currency": "USD",
+    "marketcap_raw": 17188896768.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "MU",
+    "quote_currency": "USD",
+    "marketcap_raw": 783626731520.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "NEM.DE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 6207629824.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "NFLX",
+    "quote_currency": "USD",
+    "marketcap_raw": 252867559424.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "NVDA",
+    "quote_currency": "USD",
+    "marketcap_raw": 3683624943616.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "NWG.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 3600000000.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PDEX",
+    "quote_currency": "USD",
+    "marketcap_raw": 202304064.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PEGA",
+    "quote_currency": "USD",
+    "marketcap_raw": 4800251904.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PENG",
+    "quote_currency": "USD",
+    "marketcap_raw": 2542261760.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PGNY",
+    "quote_currency": "USD",
+    "marketcap_raw": 2702857216.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PLEJD.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 10594768896.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "PLTR",
+    "quote_currency": "USD",
+    "marketcap_raw": 405735309312.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "RHM.DE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 36139749376.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SANM",
+    "quote_currency": "USD",
+    "marketcap_raw": 7993940480.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SECT-B.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 76450455552.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SEI",
+    "quote_currency": "USD",
+    "marketcap_raw": 6462004736.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SENSO.HE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 2043870208.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SEZL",
+    "quote_currency": "USD",
+    "marketcap_raw": 4981700608.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SGN.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 2070856448.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SIMO",
+    "quote_currency": "USD",
+    "marketcap_raw": 5610796032.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SLYG.F",
+    "quote_currency": "EUR",
+    "marketcap_raw": 1158484224.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SMCI",
+    "quote_currency": "USD",
+    "marketcap_raw": 15676428288.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SMTC",
+    "quote_currency": "USD",
+    "marketcap_raw": 9626506240.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "SNDK",
+    "quote_currency": "USD",
+    "marketcap_raw": 102254829568.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "STRL",
+    "quote_currency": "USD",
+    "marketcap_raw": 8598054912.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "STX",
+    "quote_currency": "USD",
+    "marketcap_raw": 129378344960.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "TASE.TA",
+    "quote_currency": "ILA",
+    "marketcap_raw": 12516875264.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "TEA.AX",
+    "quote_currency": "AUD",
+    "marketcap_raw": 2349699584.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "THEON.AS",
+    "quote_currency": "EUR",
+    "marketcap_raw": 2270328832.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "TPRO.MI",
+    "quote_currency": "EUR",
+    "marketcap_raw": 12108438528.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "UBER",
+    "quote_currency": "USD",
+    "marketcap_raw": 134438567936.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "VICR",
+    "quote_currency": "USD",
+    "marketcap_raw": 6384658944.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "VNP.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 3146836992.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "VRT",
+    "quote_currency": "USD",
+    "marketcap_raw": 72291246080.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "VSEC",
+    "quote_currency": "USD",
+    "marketcap_raw": 5247940096.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "VYT.MC",
+    "quote_currency": "EUR",
+    "marketcap_raw": 97814848.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "WDC",
+    "quote_currency": "USD",
+    "marketcap_raw": 120393596928.0
+  },
+  {
+    "date": "2026-12-01",
+    "ticker": "ZEAL.CO",
+    "quote_currency": "DKK",
+    "marketcap_raw": 15408613376.0
   }
 ]

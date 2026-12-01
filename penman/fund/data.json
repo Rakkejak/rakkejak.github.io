@@ -1,24 +1,149 @@
 {
-  "asof": "2026-11-27",
+  "asof": "2026-11-30",
   "name": "Rakkejak Fund",
   "summary": {
-    "invested_eur": 0.0,
-    "value_eur": 0.0,
-    "equity_eur": 0.0,
+    "invested_eur": 9000.0,
+    "value_eur": 9000.0,
+    "equity_eur": 9000.0,
     "cash_eur": 0.0,
-    "return_pct": null,
-    "twr_pct": null,
+    "return_pct": 0.0,
+    "twr_pct": 0.0,
     "xirr_pct": null,
-    "sp500_value_eur": 0.0,
-    "world_value_eur": 0.0,
-    "sp500_twr_pct": null,
-    "world_twr_pct": null,
+    "sp500_value_eur": 9000.0,
+    "world_value_eur": 9000.0,
+    "sp500_twr_pct": 0.0,
+    "world_twr_pct": 0.0,
     "dividends_eur": 0.0,
     "sale_proceeds_eur": 0.0,
     "realized_gain_eur": 0.0
   },
-  "positions": [],
-  "curves": [],
+  "positions": [
+    {
+      "ticker": "2767.T",
+      "company": "Tsuburaya Fields Holdings",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 13.872011,
+      "value_eur": 1000.0,
+      "current_price_eur": 13.872011,
+      "current_price_local": 2420.0,
+      "currency": "JPY",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "9418.T",
+      "company": "U-NEXT HOLDINGS",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 10.684888,
+      "value_eur": 1000.0,
+      "current_price_eur": 10.684888,
+      "current_price_local": 1864.0,
+      "currency": "JPY",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "BCRX",
+      "company": "BioCryst Pharmaceuticals",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 6.896386,
+      "value_eur": 1000.0,
+      "current_price_eur": 6.896386,
+      "current_price_local": 7.54,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "FTLF",
+      "company": "FitLife Brands",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 6.457358,
+      "value_eur": 1000.0,
+      "current_price_eur": 6.457358,
+      "current_price_local": 7.06,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "GCMG",
+      "company": "GCM Grosvenor",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 12.155566,
+      "value_eur": 1000.0,
+      "current_price_eur": 12.155566,
+      "current_price_local": 13.29,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 631.522358,
+      "value_eur": 1000.0,
+      "current_price_eur": 631.522358,
+      "current_price_local": 690.460022,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "SANM",
+      "company": "Sanmina Corporation",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 138.522226,
+      "value_eur": 1000.0,
+      "current_price_eur": 138.522226,
+      "current_price_local": 151.449997,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 21.75014,
+      "value_eur": 1000.0,
+      "current_price_eur": 21.75014,
+      "current_price_local": 23.780001,
+      "currency": "USD",
+      "return_pct": -0.0,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "date": "2026-11-30",
+      "invested_eur": 1000.0,
+      "buy_eur": 82.162113,
+      "value_eur": 1000.0,
+      "current_price_eur": 82.162113,
+      "current_price_local": 89.830002,
+      "currency": "USD",
+      "return_pct": 0.0,
+      "status": "GROEN"
+    }
+  ],
+  "curves": [
+    {
+      "date": "2026-11-30",
+      "portfolio": 0.0,
+      "sp500": 0.0,
+      "world": 0.0
+    }
+  ],
   "pending_orders": [
     {
       "id": "BUY-2026-11-27-1INN.DE",
@@ -31,32 +156,6 @@
         "last_reviewed_fiscal_end": "2025-12-31",
         "last_reviewed_model": "Penman New Style - 1INN 2025*.numbers",
         "last_reviewed_oi": 63.480000000000004
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-2767.T",
-      "ticker": "2767.T",
-      "company": "Tsuburaya Fields Holdings",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-03-31",
-        "last_reviewed_model": "Penman New Style - 2767 (Tsuburaya) 2026*.numbers",
-        "last_reviewed_oi": 17294.0
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-9418.T",
-      "ticker": "9418.T",
-      "company": "U-NEXT HOLDINGS",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-08-31",
-        "last_reviewed_model": "Penman New Style - 9418 (U-next) 2025*.numbers",
-        "last_reviewed_oi": 32030.0
       }
     },
     {
@@ -73,19 +172,6 @@
       }
     },
     {
-      "id": "BUY-2026-11-27-BCRX",
-      "ticker": "BCRX",
-      "company": "BioCryst Pharmaceuticals",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - BCRX 2025*.numbers",
-        "last_reviewed_oi": 347.3
-      }
-    },
-    {
       "id": "BUY-2026-11-27-DELIA.OL",
       "ticker": "DELIA.OL",
       "company": "Dellia Group",
@@ -96,45 +182,6 @@
         "last_reviewed_fiscal_end": "2025-12-31",
         "last_reviewed_model": "Penman New Style - DELIA 2025*.numbers",
         "last_reviewed_oi": 93.26
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-FTLF",
-      "ticker": "FTLF",
-      "company": "FitLife Brands",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - FTLF 2025*.numbers",
-        "last_reviewed_oi": 13.18
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-GCMG",
-      "ticker": "GCMG",
-      "company": "GCM Grosvenor",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - GCMG 2025*.numbers",
-        "last_reviewed_oi": 133.45
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-MU",
-      "ticker": "MU",
-      "company": "Micron Technology",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-09-03",
-        "last_reviewed_model": "Penman New Style - MU 2026*.numbers",
-        "last_reviewed_oi": 99340.0
       }
     },
     {
@@ -151,45 +198,6 @@
       }
     },
     {
-      "id": "BUY-2026-11-27-SANM",
-      "ticker": "SANM",
-      "company": "Sanmina Corporation",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-10-03",
-        "last_reviewed_model": "Penman New Style - SANM 2026*.numbers",
-        "last_reviewed_oi": 908.6
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-SMCI",
-      "ticker": "SMCI",
-      "company": "Super Micro Computer",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-06-30",
-        "last_reviewed_model": "Penman New Style - SMCI 2025*.numbers",
-        "last_reviewed_oi": 2770.4900000000002
-      }
-    },
-    {
-      "id": "BUY-2026-11-27-SNDK",
-      "ticker": "SNDK",
-      "company": "Sandisk",
-      "side": "BUY",
-      "signal_date": "2026-11-27",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-07-03",
-        "last_reviewed_model": "Penman New Style - SNDK 2026*.numbers",
-        "last_reviewed_oi": 12468.0
-      }
-    },
-    {
       "id": "BUY-2026-11-27-ZEAL.CO",
       "ticker": "ZEAL.CO",
       "company": "Zealand Pharma",
@@ -201,9 +209,149 @@
         "last_reviewed_model": "Penman New Style - ZEAL 2025*.numbers",
         "last_reviewed_oi": 6917.1
       }
+    },
+    {
+      "id": "BUY-2026-12-01-3798.T",
+      "ticker": "3798.T",
+      "company": "ULS Group",
+      "side": "BUY",
+      "signal_date": "2026-12-01",
+      "initial": false,
+      "oi20_baseline": {
+        "last_reviewed_fiscal_end": "2026-03-31",
+        "last_reviewed_model": "Penman New Style - 3798 2026* (ULS).numbers",
+        "last_reviewed_oi": 3048.0
+      }
     }
   ],
-  "transactions": [],
+  "transactions": [
+    {
+      "id": "BUY-2026-11-27-2767.T",
+      "ticker": "2767.T",
+      "company": "Tsuburaya Fields Holdings",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 72.087601591,
+      "price_local": 2420.0,
+      "currency": "JPY",
+      "fx_per_eur": 174.45199585,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-9418.T",
+      "ticker": "9418.T",
+      "company": "U-NEXT HOLDINGS",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 93.590126529,
+      "price_local": 1864.0,
+      "currency": "JPY",
+      "fx_per_eur": 174.45199585,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-BCRX",
+      "ticker": "BCRX",
+      "company": "BioCryst Pharmaceuticals",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 145.003492801,
+      "price_local": 7.539999962,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-FTLF",
+      "ticker": "FTLF",
+      "company": "FitLife Brands",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 154.862087684,
+      "price_local": 7.059999943,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-GCMG",
+      "ticker": "GCMG",
+      "company": "GCM Grosvenor",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 82.266842237,
+      "price_local": 13.289999962,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-MU",
+      "ticker": "MU",
+      "company": "Micron Technology",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 1.583475213,
+      "price_local": 690.460021973,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-SANM",
+      "ticker": "SANM",
+      "company": "Sanmina Corporation",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 7.21905812,
+      "price_local": 151.449996948,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-SMCI",
+      "ticker": "SMCI",
+      "company": "Super Micro Computer",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 45.976715669,
+      "price_local": 23.780000687,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-11-27-SNDK",
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "side": "BUY",
+      "date": "2026-11-30",
+      "signal_date": "2026-11-27",
+      "shares": 12.171059868,
+      "price_local": 89.830001831,
+      "currency": "USD",
+      "fx_per_eur": 1.09332633,
+      "amount_eur": 1000.0,
+      "reason": ""
+    }
+  ],
   "methodology": {
     "external_cashflows": "Matched by date and amount in Penman, SPY and URTH",
     "benchmarks": "Buy and hold; dividends reinvested",
@@ -226,7 +374,8 @@
       "SANM": "USD",
       "SMCI": "USD",
       "SNDK": "USD",
-      "ZEAL.CO": "DKK"
+      "ZEAL.CO": "DKK",
+      "3798.T": "JPY"
     }
   },
   "warnings": []
