@@ -1,18 +1,18 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-02",
   "name": "Rakkejak Fund",
   "summary": {
-    "invested_eur": 14000.0,
-    "value_eur": 14506.03,
-    "equity_eur": 14496.96,
-    "cash_eur": 9.07,
-    "return_pct": 0.03614531,
-    "twr_pct": 0.03614531,
-    "xirr_pct": 428941.14703816583,
-    "sp500_value_eur": 14182.38,
-    "world_value_eur": 14190.32,
-    "sp500_twr_pct": 0.01302718,
-    "world_twr_pct": 0.01359412,
+    "invested_eur": 14990.93,
+    "value_eur": 15420.59,
+    "equity_eur": 15420.59,
+    "cash_eur": 0.0,
+    "return_pct": 0.02866121,
+    "twr_pct": 0.03068987,
+    "xirr_pct": 248.74826248058343,
+    "sp500_value_eur": 15201.6,
+    "world_value_eur": 15250.9,
+    "sp500_twr_pct": 0.01504828,
+    "world_twr_pct": 0.01856932,
     "dividends_eur": 9.07,
     "sale_proceeds_eur": 0.0,
     "realized_gain_eur": 0.0
@@ -24,11 +24,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 41.0,
-      "value_eur": 1132.93,
-      "current_price_eur": 46.450001,
-      "current_price_local": 46.450001,
+      "value_eur": 1098.78,
+      "current_price_eur": 45.049999,
+      "current_price_local": 45.049999,
       "currency": "EUR",
-      "return_pct": 0.13292685,
+      "return_pct": 0.09878047,
       "status": "GROEN"
     },
     {
@@ -37,11 +37,24 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 13.872011,
-      "value_eur": 997.69,
-      "current_price_eur": 13.839954,
-      "current_price_local": 2404.0,
+      "value_eur": 992.29,
+      "current_price_eur": 13.765122,
+      "current_price_local": 2402.0,
       "currency": "JPY",
-      "return_pct": -0.0023109,
+      "return_pct": -0.00770534,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "3798.T",
+      "company": "ULS Group",
+      "date": "2026-12-02",
+      "invested_eur": 1000.0,
+      "buy_eur": 2.664772,
+      "value_eur": 1000.0,
+      "current_price_eur": 2.664772,
+      "current_price_local": 465.0,
+      "currency": "JPY",
+      "return_pct": 0.0,
       "status": "GROEN"
     },
     {
@@ -50,11 +63,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 10.684888,
-      "value_eur": 993.01,
-      "current_price_eur": 10.610248,
-      "current_price_local": 1843.0,
+      "value_eur": 995.44,
+      "current_price_eur": 10.636165,
+      "current_price_local": 1856.0,
       "currency": "JPY",
-      "return_pct": -0.00698557,
+      "return_pct": -0.00456002,
       "status": "GROEN"
     },
     {
@@ -63,11 +76,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 11.414245,
-      "value_eur": 1030.88,
-      "current_price_eur": 11.76671,
-      "current_price_local": 52.5,
+      "value_eur": 1026.93,
+      "current_price_eur": 11.721585,
+      "current_price_local": 52.0,
       "currency": "PLN",
-      "return_pct": 0.03087939,
+      "return_pct": 0.02692599,
       "status": "BLAUW_GEEL"
     },
     {
@@ -76,11 +89,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 6.896386,
-      "value_eur": 996.63,
-      "current_price_eur": 6.873147,
-      "current_price_local": 7.48,
+      "value_eur": 1040.27,
+      "current_price_eur": 7.174122,
+      "current_price_local": 7.79,
       "currency": "USD",
-      "return_pct": -0.00336967,
+      "return_pct": 0.04027276,
       "status": "GROEN"
     },
     {
@@ -89,11 +102,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 1.67876,
-      "value_eur": 948.41,
-      "current_price_eur": 1.59216,
+      "value_eur": 952.03,
+      "current_price_eur": 1.598222,
       "current_price_local": 17.040001,
       "currency": "NOK",
-      "return_pct": -0.05158543,
+      "return_pct": -0.04797476,
       "status": "GROEN"
     },
     {
@@ -102,11 +115,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 6.457358,
-      "value_eur": 991.82,
-      "current_price_eur": 6.404523,
-      "current_price_local": 6.97,
+      "value_eur": 907.05,
+      "current_price_eur": 5.857178,
+      "current_price_local": 6.36,
       "currency": "USD",
-      "return_pct": -0.00818216,
+      "return_pct": -0.09294516,
       "status": "GROEN"
     },
     {
@@ -115,11 +128,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 12.155566,
-      "value_eur": 1004.62,
-      "current_price_eur": 12.211781,
+      "value_eur": 1006.89,
+      "current_price_eur": 12.239292,
       "current_price_local": 13.29,
       "currency": "USD",
-      "return_pct": 0.00462469,
+      "return_pct": 0.00688789,
       "status": "GROEN"
     },
     {
@@ -128,11 +141,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 631.522358,
-      "value_eur": 1064.45,
-      "current_price_eur": 672.226878,
-      "current_price_local": 731.580017,
+      "value_eur": 1049.25,
+      "current_price_eur": 662.625506,
+      "current_price_local": 719.51001,
       "currency": "USD",
-      "return_pct": 0.0644546,
+      "return_pct": 0.04925106,
       "status": "GROEN"
     },
     {
@@ -141,11 +154,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 17.939874,
-      "value_eur": 1093.16,
-      "current_price_eur": 19.611183,
-      "current_price_local": 87.5,
+      "value_eur": 1147.19,
+      "current_price_eur": 20.580398,
+      "current_price_local": 91.300003,
       "currency": "PLN",
-      "return_pct": 0.09316168,
+      "return_pct": 0.14718745,
       "status": "GROEN"
     },
     {
@@ -154,11 +167,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 138.522226,
-      "value_eur": 1099.61,
-      "current_price_eur": 152.321072,
-      "current_price_local": 165.770004,
+      "value_eur": 1085.94,
+      "current_price_eur": 150.426327,
+      "current_price_local": 163.339996,
       "currency": "USD",
-      "return_pct": 0.09961467,
+      "return_pct": 0.08593639,
       "status": "GROEN"
     },
     {
@@ -167,11 +180,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 21.75014,
-      "value_eur": 1082.78,
-      "current_price_eur": 23.550636,
-      "current_price_local": 25.629999,
+      "value_eur": 1083.1,
+      "current_price_eur": 23.557644,
+      "current_price_local": 25.58,
       "currency": "USD",
-      "return_pct": 0.08278087,
+      "return_pct": 0.08310308,
       "status": "GROEN"
     },
     {
@@ -180,11 +193,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 82.162113,
-      "value_eur": 1049.81,
-      "current_price_eur": 86.254323,
-      "current_price_local": 93.870003,
+      "value_eur": 1009.58,
+      "current_price_eur": 82.94906,
+      "current_price_local": 90.07,
       "currency": "USD",
-      "return_pct": 0.04980653,
+      "return_pct": 0.00957798,
       "status": "GROEN"
     },
     {
@@ -193,11 +206,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 31.085282,
-      "value_eur": 1011.15,
-      "current_price_eur": 31.431813,
-      "current_price_local": 234.899994,
+      "value_eur": 1025.85,
+      "current_price_eur": 31.888814,
+      "current_price_local": 238.300003,
       "currency": "DKK",
-      "return_pct": 0.01114775,
+      "return_pct": 0.0258493,
       "status": "GROEN"
     }
   ],
@@ -213,23 +226,15 @@
       "portfolio": 0.03614531,
       "sp500": 0.01302718,
       "world": 0.01359412
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "id": "BUY-2026-12-01-3798.T",
-      "ticker": "3798.T",
-      "company": "ULS Group",
-      "side": "BUY",
-      "signal_date": "2026-12-01",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2026-03-31",
-        "last_reviewed_model": "Penman New Style - 3798 2026* (ULS).numbers",
-        "last_reviewed_oi": 3048.0
-      }
+      "date": "2026-12-02",
+      "portfolio": 0.03068987,
+      "sp500": 0.01504828,
+      "world": 0.01856932
     }
   ],
+  "pending_orders": [],
   "transactions": [
     {
       "id": "BUY-2026-11-27-1INN.DE",
@@ -424,6 +429,20 @@
       "price_local": 232.3,
       "currency": "DKK",
       "fx_per_eur": 7.472990036,
+      "amount_eur": 1000.0,
+      "reason": ""
+    },
+    {
+      "id": "BUY-2026-12-01-3798.T",
+      "ticker": "3798.T",
+      "company": "ULS Group",
+      "side": "BUY",
+      "date": "2026-12-02",
+      "signal_date": "2026-12-01",
+      "shares": 375.266651441,
+      "price_local": 465.0,
+      "currency": "JPY",
+      "fx_per_eur": 174.49899292,
       "amount_eur": 1000.0,
       "reason": ""
     }
