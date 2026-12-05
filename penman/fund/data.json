@@ -8,7 +8,7 @@
     "cash_eur": 0.0,
     "return_pct": 0.02617716,
     "twr_pct": 0.02820091,
-    "xirr_pct": 10.469419369667783,
+    "xirr_pct": null,
     "sp500_value_eur": 15042.6,
     "world_value_eur": 15139.18,
     "sp500_twr_pct": 0.00443112,
@@ -25,10 +25,10 @@
       "invested_eur": 1000.0,
       "buy_eur": 41.0,
       "value_eur": 879.27,
-      "current_price_eur": 36.05,
-      "current_price_local": 36.05,
+      "current_price_eur": 36.049999,
+      "current_price_local": 36.049999,
       "currency": "EUR",
-      "return_pct": -0.12073171,
+      "return_pct": -0.12073173,
       "status": "GROEN"
     },
     {
@@ -106,7 +106,7 @@
       "current_price_eur": 1.596054,
       "current_price_local": 17.02,
       "currency": "NOK",
-      "return_pct": -0.04926612,
+      "return_pct": -0.0492661,
       "status": "GROEN"
     },
     {
