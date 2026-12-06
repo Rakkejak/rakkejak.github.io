@@ -35800,5 +35800,4755 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "000660.KS",
+    "quote_currency": "KRW",
+    "marketcap_raw": 883582146969600.0,
+    "shares_outstanding": 705173324.0,
+    "reference_price": 1253000.0,
+    "reference_time": 1796365810,
+    "previous_close": 1337000.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:21.007149+00:00",
+    "fx_provenance": {
+      "source_currency": "KRW",
+      "destination_currency": "KRW",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:21.007428+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "000660.KS",
+        "quote_currency": "KRW",
+        "marketcap_raw": 883582146969600.0,
+        "shares_outstanding": 705173324.0,
+        "reference_price": 1253000.0,
+        "reference_time": 1796365810,
+        "previous_close": 1337000.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:21.007149+00:00",
+        "fx_provenance": {
+          "source_currency": "KRW",
+          "destination_currency": "KRW",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:21.007428+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "005930.KS",
+    "quote_currency": "KRW",
+    "marketcap_raw": 1229451836784640.0,
+    "shares_outstanding": 5709556199.0,
+    "reference_price": 188800.0,
+    "reference_time": 1796365803,
+    "previous_close": 201000.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:21.632588+00:00",
+    "fx_provenance": {
+      "source_currency": "KRW",
+      "destination_currency": "KRW",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:21.007428+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "005930.KS",
+        "quote_currency": "KRW",
+        "marketcap_raw": 1229451836784640.0,
+        "shares_outstanding": 5709556199.0,
+        "reference_price": 188800.0,
+        "reference_time": 1796365803,
+        "previous_close": 201000.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:21.632588+00:00",
+        "fx_provenance": {
+          "source_currency": "KRW",
+          "destination_currency": "KRW",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:21.007428+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "2222.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 444634595328.0,
+    "shares_outstanding": 154494302.0,
+    "reference_price": 2878.0,
+    "reference_time": 1796365800,
+    "previous_close": 2831.5,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:07.538419+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "2222.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 444634595328.0,
+        "shares_outstanding": 154494302.0,
+        "reference_price": 2878.0,
+        "reference_time": 1796365800,
+        "previous_close": 2831.5,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:07.538419+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "2330.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 58607148204032.0,
+    "shares_outstanding": 25932364970.0,
+    "reference_price": 2260.0,
+    "reference_time": 1796362203,
+    "previous_close": 2315.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:17.871701+00:00",
+    "fx_provenance": {
+      "source_currency": "TWD",
+      "destination_currency": "TWD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "2330.TW",
+        "quote_currency": "TWD",
+        "marketcap_raw": 58607148204032.0,
+        "shares_outstanding": 25932364970.0,
+        "reference_price": 2260.0,
+        "reference_time": 1796362203,
+        "previous_close": 2315.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:17.871701+00:00",
+        "fx_provenance": {
+          "source_currency": "TWD",
+          "destination_currency": "TWD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "2451.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 104157667328.0,
+    "shares_outstanding": 431294675.0,
+    "reference_price": 241.5,
+    "reference_time": 1796362209,
+    "previous_close": 244.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:18.315719+00:00",
+    "fx_provenance": {
+      "source_currency": "TWD",
+      "destination_currency": "TWD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "2451.TW",
+        "quote_currency": "TWD",
+        "marketcap_raw": 104157667328.0,
+        "shares_outstanding": 431294675.0,
+        "reference_price": 241.5,
+        "reference_time": 1796362209,
+        "previous_close": 244.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:18.315719+00:00",
+        "fx_provenance": {
+          "source_currency": "TWD",
+          "destination_currency": "TWD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "2767.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 149839134720.0,
+    "shares_outstanding": 62303178.0,
+    "reference_price": 2405.0,
+    "reference_time": 1796365800,
+    "previous_close": 2391.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:36.030982+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "2767.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 149839134720.0,
+        "shares_outstanding": 62303178.0,
+        "reference_price": 2405.0,
+        "reference_time": 1796365800,
+        "previous_close": 2391.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:36.030982+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "3037.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 1294661320704.0,
+    "shares_outstanding": 1642971281.0,
+    "reference_price": 788.0,
+    "reference_time": 1796362202,
+    "previous_close": 826.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:18.732943+00:00",
+    "fx_provenance": {
+      "source_currency": "TWD",
+      "destination_currency": "TWD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "3037.TW",
+        "quote_currency": "TWD",
+        "marketcap_raw": 1294661320704.0,
+        "shares_outstanding": 1642971281.0,
+        "reference_price": 788.0,
+        "reference_time": 1796362202,
+        "previous_close": 826.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:18.732943+00:00",
+        "fx_provenance": {
+          "source_currency": "TWD",
+          "destination_currency": "TWD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "3798.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 28544665600.0,
+    "shares_outstanding": 56975380.0,
+    "reference_price": 501.0,
+    "reference_time": 1796365800,
+    "previous_close": 484.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:37.793323+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "3798.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 28544665600.0,
+        "shares_outstanding": 56975380.0,
+        "reference_price": 501.0,
+        "reference_time": 1796365800,
+        "previous_close": 484.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:37.793323+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "4431.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 58268446720.0,
+    "shares_outstanding": 19262297.0,
+    "reference_price": 3025.0,
+    "reference_time": 1796365800,
+    "previous_close": 3100.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:38.226689+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "4431.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 58268446720.0,
+        "shares_outstanding": 19262297.0,
+        "reference_price": 3025.0,
+        "reference_time": 1796365800,
+        "previous_close": 3100.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:38.226689+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "6223.TWO",
+    "quote_currency": "TWD",
+    "marketcap_raw": 485497405440.0,
+    "shares_outstanding": 97981309.0,
+    "reference_price": 4955.0,
+    "reference_time": 1796362219,
+    "previous_close": 5060.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:19.161509+00:00",
+    "fx_provenance": {
+      "source_currency": "TWD",
+      "destination_currency": "TWD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "6223.TWO",
+        "quote_currency": "TWD",
+        "marketcap_raw": 485497405440.0,
+        "shares_outstanding": 97981309.0,
+        "reference_price": 4955.0,
+        "reference_time": 1796362219,
+        "previous_close": 5060.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:19.161509+00:00",
+        "fx_provenance": {
+          "source_currency": "TWD",
+          "destination_currency": "TWD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "6531.TW",
+    "quote_currency": "TWD",
+    "marketcap_raw": 90244628480.0,
+    "shares_outstanding": 163191000.0,
+    "reference_price": 553.0,
+    "reference_time": 1796362229,
+    "previous_close": 590.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:19.545909+00:00",
+    "fx_provenance": {
+      "source_currency": "TWD",
+      "destination_currency": "TWD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "6531.TW",
+        "quote_currency": "TWD",
+        "marketcap_raw": 90244628480.0,
+        "shares_outstanding": 163191000.0,
+        "reference_price": 553.0,
+        "reference_time": 1796362229,
+        "previous_close": 590.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:19.545909+00:00",
+        "fx_provenance": {
+          "source_currency": "TWD",
+          "destination_currency": "TWD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:17.871820+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "6857.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 20182804201472.0,
+    "shares_outstanding": 722103842.0,
+    "reference_price": 27950.0,
+    "reference_time": 1796365800,
+    "previous_close": 29680.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:38.596812+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "6857.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 20182804201472.0,
+        "shares_outstanding": 722103842.0,
+        "reference_price": 27950.0,
+        "reference_time": 1796365800,
+        "previous_close": 29680.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:38.596812+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "688008.SS",
+    "quote_currency": "CNY",
+    "marketcap_raw": 179821871104.0,
+    "shares_outstanding": 1144764521.0,
+    "reference_price": 147.33,
+    "reference_time": 1796367601,
+    "previous_close": 153.8,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:20.040419+00:00",
+    "fx_provenance": {
+      "source_currency": "CNY",
+      "destination_currency": "CNY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:20.040553+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "688008.SS",
+        "quote_currency": "CNY",
+        "marketcap_raw": 179821871104.0,
+        "shares_outstanding": 1144764521.0,
+        "reference_price": 147.33,
+        "reference_time": 1796367601,
+        "previous_close": 153.8,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:20.040419+00:00",
+        "fx_provenance": {
+          "source_currency": "CNY",
+          "destination_currency": "CNY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:20.040553+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "7747.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 1141425176576.0,
+    "shares_outstanding": 265324323.0,
+    "reference_price": 4302.0,
+    "reference_time": 1796365800,
+    "previous_close": 4354.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:20.497968+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "7747.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 1141425176576.0,
+        "shares_outstanding": 265324323.0,
+        "reference_price": 4302.0,
+        "reference_time": 1796365800,
+        "previous_close": 4354.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:20.497968+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "8136.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 1239549870080.0,
+    "shares_outstanding": 1213460469.0,
+    "reference_price": 1021.5,
+    "reference_time": 1796365800,
+    "previous_close": 1037.5,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:07.991987+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "8136.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 1239549870080.0,
+        "shares_outstanding": 1213460469.0,
+        "reference_price": 1021.5,
+        "reference_time": 1796365800,
+        "previous_close": 1037.5,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:07.991987+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "9418.T",
+    "quote_currency": "JPY",
+    "marketcap_raw": 339285213184.0,
+    "shares_outstanding": 180374910.0,
+    "reference_price": 1881.0,
+    "reference_time": 1796365800,
+    "previous_close": 1882.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T08:35:51.626750+00:00",
+    "fx_provenance": {
+      "source_currency": "JPY",
+      "destination_currency": "JPY",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "9418.T",
+        "quote_currency": "JPY",
+        "marketcap_raw": 339285213184.0,
+        "shares_outstanding": 180374910.0,
+        "reference_price": 1881.0,
+        "reference_time": 1796365800,
+        "previous_close": 1882.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T08:35:51.626750+00:00",
+        "fx_provenance": {
+          "source_currency": "JPY",
+          "destination_currency": "JPY",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:51.627076+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ACAD",
+    "quote_currency": "USD",
+    "marketcap_raw": 3088453888.0,
+    "shares_outstanding": 172828972.0,
+    "reference_price": 17.87,
+    "reference_time": 1796418001,
+    "previous_close": 17.9,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:08.401249+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ACAD",
+        "quote_currency": "USD",
+        "marketcap_raw": 3088453888.0,
+        "shares_outstanding": 172828972.0,
+        "reference_price": 17.87,
+        "reference_time": 1796418001,
+        "previous_close": 17.9,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:08.401249+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ALAB",
+    "quote_currency": "USD",
+    "marketcap_raw": 35206352896.0,
+    "shares_outstanding": 174782075.0,
+    "reference_price": 201.43,
+    "reference_time": 1796418001,
+    "previous_close": 217.5,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:22.094899+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ALAB",
+        "quote_currency": "USD",
+        "marketcap_raw": 35206352896.0,
+        "shares_outstanding": 174782075.0,
+        "reference_price": 201.43,
+        "reference_time": 1796418001,
+        "previous_close": 217.5,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:22.094899+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ALNY",
+    "quote_currency": "USD",
+    "marketcap_raw": 23664089088.0,
+    "shares_outstanding": 133937576.0,
+    "reference_price": 176.68,
+    "reference_time": 1796418001,
+    "previous_close": 176.94,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:22.619265+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ALNY",
+        "quote_currency": "USD",
+        "marketcap_raw": 23664089088.0,
+        "shares_outstanding": 133937576.0,
+        "reference_price": 176.68,
+        "reference_time": 1796418001,
+        "previous_close": 176.94,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:22.619265+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "APH",
+    "quote_currency": "USD",
+    "marketcap_raw": 195886497792.0,
+    "shares_outstanding": 2469261188.0,
+    "reference_price": 79.33,
+    "reference_time": 1796418002,
+    "previous_close": 82.08,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:08.837950+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "APH",
+        "quote_currency": "USD",
+        "marketcap_raw": 195886497792.0,
+        "shares_outstanding": 2469261188.0,
+        "reference_price": 79.33,
+        "reference_time": 1796418002,
+        "previous_close": 82.08,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:08.837950+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "APP",
+    "quote_currency": "USD",
+    "marketcap_raw": 128383991808.0,
+    "shares_outstanding": 301258338.0,
+    "reference_price": 387.49,
+    "reference_time": 1796418001,
+    "previous_close": 400.83,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:09.293641+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "APP",
+        "quote_currency": "USD",
+        "marketcap_raw": 128383991808.0,
+        "shares_outstanding": 301258338.0,
+        "reference_price": 387.49,
+        "reference_time": 1796418001,
+        "previous_close": 400.83,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:09.293641+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ASML.AS",
+    "quote_currency": "EUR",
+    "marketcap_raw": 475990884352.0,
+    "shares_outstanding": 385417742.0,
+    "reference_price": 1235.0,
+    "reference_time": 1796402345,
+    "previous_close": 1263.8,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:23.033091+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ASML.AS",
+        "quote_currency": "EUR",
+        "marketcap_raw": 475990884352.0,
+        "shares_outstanding": 385417742.0,
+        "reference_price": 1235.0,
+        "reference_time": 1796402345,
+        "previous_close": 1263.8,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:23.033091+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ATR.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 494732224.0,
+    "shares_outstanding": 9230079.0,
+    "reference_price": 53.6,
+    "reference_time": 1796399982,
+    "previous_close": 52.2,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:23.429796+00:00",
+    "fx_provenance": {
+      "source_currency": "PLN",
+      "destination_currency": "PLN",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ATR.WA",
+        "quote_currency": "PLN",
+        "marketcap_raw": 494732224.0,
+        "shares_outstanding": 9230079.0,
+        "reference_price": 53.6,
+        "reference_time": 1796399982,
+        "previous_close": 52.2,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:23.429796+00:00",
+        "fx_provenance": {
+          "source_currency": "PLN",
+          "destination_currency": "PLN",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "AVGO",
+    "quote_currency": "USD",
+    "marketcap_raw": 1514099965952.0,
+    "shares_outstanding": 4773629865.0,
+    "reference_price": 317.18,
+    "reference_time": 1796418000,
+    "previous_close": 344.08,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T08:35:52.117303+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "AVGO",
+        "quote_currency": "USD",
+        "marketcap_raw": 1514099965952.0,
+        "shares_outstanding": 4773629865.0,
+        "reference_price": 317.18,
+        "reference_time": 1796418000,
+        "previous_close": 344.08,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T08:35:52.117303+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "AVPT",
+    "quote_currency": "USD",
+    "marketcap_raw": 3934736384.0,
+    "shares_outstanding": 210076688.0,
+    "reference_price": 18.73,
+    "reference_time": 1796418001,
+    "previous_close": 18.66,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:23.868462+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "AVPT",
+        "quote_currency": "USD",
+        "marketcap_raw": 3934736384.0,
+        "shares_outstanding": 210076688.0,
+        "reference_price": 18.73,
+        "reference_time": 1796418001,
+        "previous_close": 18.66,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:23.868462+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "BCRX",
+    "quote_currency": "USD",
+    "marketcap_raw": 1940036480.0,
+    "shares_outstanding": 257299269.0,
+    "reference_price": 7.54,
+    "reference_time": 1796418000,
+    "previous_close": 7.78,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:24.624761+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "BCRX",
+        "quote_currency": "USD",
+        "marketcap_raw": 1940036480.0,
+        "shares_outstanding": 257299269.0,
+        "reference_price": 7.54,
+        "reference_time": 1796418000,
+        "previous_close": 7.78,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:24.624761+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "BONEX.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 23497635840.0,
+    "shares_outstanding": 64982398.0,
+    "reference_price": 361.6,
+    "reference_time": 1796401792,
+    "previous_close": 356.2,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:25.032549+00:00",
+    "fx_provenance": {
+      "source_currency": "SEK",
+      "destination_currency": "SEK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "BONEX.ST",
+        "quote_currency": "SEK",
+        "marketcap_raw": 23497635840.0,
+        "shares_outstanding": 64982398.0,
+        "reference_price": 361.6,
+        "reference_time": 1796401792,
+        "previous_close": 356.2,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:25.032549+00:00",
+        "fx_provenance": {
+          "source_currency": "SEK",
+          "destination_currency": "SEK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "CLS.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 36823384064.0,
+    "shares_outstanding": 126111808.0,
+    "reference_price": 291.99,
+    "reference_time": 1796418000,
+    "previous_close": 328.63,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:25.429077+00:00",
+    "fx_provenance": {
+      "source_currency": "CAD",
+      "destination_currency": "CAD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "CLS.TO",
+        "quote_currency": "CAD",
+        "marketcap_raw": 36823384064.0,
+        "shares_outstanding": 126111808.0,
+        "reference_price": 291.99,
+        "reference_time": 1796418000,
+        "previous_close": 328.63,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:25.429077+00:00",
+        "fx_provenance": {
+          "source_currency": "CAD",
+          "destination_currency": "CAD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "CRDO",
+    "quote_currency": "USD",
+    "marketcap_raw": 19334653952.0,
+    "shares_outstanding": 189091968.0,
+    "reference_price": 102.25,
+    "reference_time": 1796418001,
+    "previous_close": 113.55,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:39.037878+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "CRDO",
+        "quote_currency": "USD",
+        "marketcap_raw": 19334653952.0,
+        "shares_outstanding": 189091968.0,
+        "reference_price": 102.25,
+        "reference_time": 1796418001,
+        "previous_close": 113.55,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:39.037878+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "CVNA",
+    "quote_currency": "USD",
+    "marketcap_raw": 80736641024.0,
+    "shares_outstanding": 722713745.0,
+    "reference_price": 73.18,
+    "reference_time": 1796418084,
+    "previous_close": 71.04,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:09.696347+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "CVNA",
+        "quote_currency": "USD",
+        "marketcap_raw": 80736641024.0,
+        "shares_outstanding": 722713745.0,
+        "reference_price": 73.18,
+        "reference_time": 1796418084,
+        "previous_close": 71.04,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:09.696347+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "DBO.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 213046800.0,
+    "shares_outstanding": 219635872.0,
+    "reference_price": 0.97,
+    "reference_time": 1796418000,
+    "previous_close": 0.92,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:36.504178+00:00",
+    "fx_provenance": {
+      "source_currency": "CAD",
+      "destination_currency": "CAD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "DBO.TO",
+        "quote_currency": "CAD",
+        "marketcap_raw": 213046800.0,
+        "shares_outstanding": 219635872.0,
+        "reference_price": 0.97,
+        "reference_time": 1796418000,
+        "previous_close": 0.92,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:36.504178+00:00",
+        "fx_provenance": {
+          "source_currency": "CAD",
+          "destination_currency": "CAD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "DELIA.OL",
+    "quote_currency": "NOK",
+    "marketcap_raw": 785671680.0,
+    "shares_outstanding": 46161672.0,
+    "reference_price": 17.02,
+    "reference_time": 1796397915,
+    "previous_close": 17.04,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:25.865391+00:00",
+    "fx_provenance": {
+      "source_currency": "NOK",
+      "destination_currency": "NOK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:25.865709+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "DELIA.OL",
+        "quote_currency": "NOK",
+        "marketcap_raw": 785671680.0,
+        "shares_outstanding": 46161672.0,
+        "reference_price": 17.02,
+        "reference_time": 1796397915,
+        "previous_close": 17.04,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:25.865391+00:00",
+        "fx_provenance": {
+          "source_currency": "NOK",
+          "destination_currency": "NOK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:25.865709+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ELA",
+    "quote_currency": "USD",
+    "marketcap_raw": 282007872.0,
+    "shares_outstanding": 25896041.0,
+    "reference_price": 10.89,
+    "reference_time": 1796418000,
+    "previous_close": 10.82,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:10.119251+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ELA",
+        "quote_currency": "USD",
+        "marketcap_raw": 282007872.0,
+        "shares_outstanding": 25896041.0,
+        "reference_price": 10.89,
+        "reference_time": 1796418000,
+        "previous_close": 10.82,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:10.119251+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "EXA.PA",
+    "quote_currency": "EUR",
+    "marketcap_raw": 2166808064.0,
+    "shares_outstanding": 16967958.0,
+    "reference_price": 127.7,
+    "reference_time": 1796402104,
+    "previous_close": 128.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:26.305698+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "EXA.PA",
+        "quote_currency": "EUR",
+        "marketcap_raw": 2166808064.0,
+        "shares_outstanding": 16967958.0,
+        "reference_price": 127.7,
+        "reference_time": 1796402104,
+        "previous_close": 128.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:26.305698+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "EXPE",
+    "quote_currency": "USD",
+    "marketcap_raw": 30619443200.0,
+    "shares_outstanding": 113050852.0,
+    "reference_price": 258.23,
+    "reference_time": 1796418001,
+    "previous_close": 252.96,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:10.517510+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "EXPE",
+        "quote_currency": "USD",
+        "marketcap_raw": 30619443200.0,
+        "shares_outstanding": 113050852.0,
+        "reference_price": 258.23,
+        "reference_time": 1796418001,
+        "previous_close": 252.96,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:10.517510+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "EXTR",
+    "quote_currency": "USD",
+    "marketcap_raw": 3765178880.0,
+    "shares_outstanding": 131190896.0,
+    "reference_price": 28.7,
+    "reference_time": 1796418000,
+    "previous_close": 28.25,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:39.392100+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "EXTR",
+        "quote_currency": "USD",
+        "marketcap_raw": 3765178880.0,
+        "shares_outstanding": 131190896.0,
+        "reference_price": 28.7,
+        "reference_time": 1796418000,
+        "previous_close": 28.25,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:39.392100+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "FICO",
+    "quote_currency": "USD",
+    "marketcap_raw": 13971581952.0,
+    "shares_outstanding": 21380929.0,
+    "reference_price": 653.46,
+    "reference_time": 1796418002,
+    "previous_close": 663.2,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:26.768649+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "FICO",
+        "quote_currency": "USD",
+        "marketcap_raw": 13971581952.0,
+        "shares_outstanding": 21380929.0,
+        "reference_price": 653.46,
+        "reference_time": 1796418002,
+        "previous_close": 663.2,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:26.768649+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "FIX",
+    "quote_currency": "USD",
+    "marketcap_raw": 41394274304.0,
+    "shares_outstanding": 34985904.0,
+    "reference_price": 1183.17,
+    "reference_time": 1796418002,
+    "previous_close": 1250.67,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:27.078134+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "FIX",
+        "quote_currency": "USD",
+        "marketcap_raw": 41394274304.0,
+        "shares_outstanding": 34985904.0,
+        "reference_price": 1183.17,
+        "reference_time": 1796418002,
+        "previous_close": 1250.67,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:27.078134+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "FRAMERY.HE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 656346432.0,
+    "shares_outstanding": 78830940.0,
+    "reference_price": 8.326,
+    "reference_time": 1796401779,
+    "previous_close": 8.075,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:27.521779+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "FRAMERY.HE",
+        "quote_currency": "EUR",
+        "marketcap_raw": 656346432.0,
+        "shares_outstanding": 78830940.0,
+        "reference_price": 8.326,
+        "reference_time": 1796401779,
+        "previous_close": 8.075,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:27.521779+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "FTLF",
+    "quote_currency": "USD",
+    "marketcap_raw": 59727220.0,
+    "shares_outstanding": 9391072.0,
+    "reference_price": 6.36,
+    "reference_time": 1796418000,
+    "previous_close": 6.06,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T08:35:52.565684+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "FTLF",
+        "quote_currency": "USD",
+        "marketcap_raw": 59727220.0,
+        "shares_outstanding": 9391072.0,
+        "reference_price": 6.36,
+        "reference_time": 1796418000,
+        "previous_close": 6.06,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T08:35:52.565684+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "GCMG",
+    "quote_currency": "USD",
+    "marketcap_raw": 819580416.0,
+    "shares_outstanding": 61254140.0,
+    "reference_price": 13.38,
+    "reference_time": 1796418001,
+    "previous_close": 13.54,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:27.983739+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "GCMG",
+        "quote_currency": "USD",
+        "marketcap_raw": 819580416.0,
+        "shares_outstanding": 61254140.0,
+        "reference_price": 13.38,
+        "reference_time": 1796418001,
+        "previous_close": 13.54,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:27.983739+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "GEV",
+    "quote_currency": "USD",
+    "marketcap_raw": 207816491008.0,
+    "shares_outstanding": 264677066.0,
+    "reference_price": 785.17,
+    "reference_time": 1796418002,
+    "previous_close": 841.39,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:28.408205+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "GEV",
+        "quote_currency": "USD",
+        "marketcap_raw": 207816491008.0,
+        "shares_outstanding": 264677066.0,
+        "reference_price": 785.17,
+        "reference_time": 1796418002,
+        "previous_close": 841.39,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:28.408205+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "GME",
+    "quote_currency": "USD",
+    "marketcap_raw": 12713424896.0,
+    "shares_outstanding": 504500990.0,
+    "reference_price": 25.2,
+    "reference_time": 1796418002,
+    "previous_close": 25.43,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:39.808540+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "GME",
+        "quote_currency": "USD",
+        "marketcap_raw": 12713424896.0,
+        "shares_outstanding": 504500990.0,
+        "reference_price": 25.2,
+        "reference_time": 1796418002,
+        "previous_close": 25.43,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:39.808540+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "GOOGL",
+    "quote_currency": "USD",
+    "marketcap_raw": 3508584841216.0,
+    "shares_outstanding": 5888000000.0,
+    "reference_price": 285.39,
+    "reference_time": 1796418001,
+    "previous_close": 291.71,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T08:35:53.409024+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "GOOGL",
+        "quote_currency": "USD",
+        "marketcap_raw": 3508584841216.0,
+        "shares_outstanding": 5888000000.0,
+        "reference_price": 285.39,
+        "reference_time": 1796418001,
+        "previous_close": 291.71,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T08:35:53.409024+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "HACK.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 17843392512.0,
+    "shares_outstanding": 289195987.0,
+    "reference_price": 61.7,
+    "reference_time": 1796401789,
+    "previous_close": 60.15,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:28.744183+00:00",
+    "fx_provenance": {
+      "source_currency": "SEK",
+      "destination_currency": "SEK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "HACK.ST",
+        "quote_currency": "SEK",
+        "marketcap_raw": 17843392512.0,
+        "shares_outstanding": 289195987.0,
+        "reference_price": 61.7,
+        "reference_time": 1796401789,
+        "previous_close": 60.15,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:28.744183+00:00",
+        "fx_provenance": {
+          "source_currency": "SEK",
+          "destination_currency": "SEK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "HANZA.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 10026067968.0,
+    "shares_outstanding": 62741350.0,
+    "reference_price": 159.8,
+    "reference_time": 1796401770,
+    "previous_close": 160.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:29.097800+00:00",
+    "fx_provenance": {
+      "source_currency": "SEK",
+      "destination_currency": "SEK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "HANZA.ST",
+        "quote_currency": "SEK",
+        "marketcap_raw": 10026067968.0,
+        "shares_outstanding": 62741350.0,
+        "reference_price": 159.8,
+        "reference_time": 1796401770,
+        "previous_close": 160.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:29.097800+00:00",
+        "fx_provenance": {
+          "source_currency": "SEK",
+          "destination_currency": "SEK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "HWM",
+    "quote_currency": "USD",
+    "marketcap_raw": 90921091072.0,
+    "shares_outstanding": 397660490.0,
+    "reference_price": 228.64,
+    "reference_time": 1796418156,
+    "previous_close": 231.35,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:11.023968+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "HWM",
+        "quote_currency": "USD",
+        "marketcap_raw": 90921091072.0,
+        "shares_outstanding": 397660490.0,
+        "reference_price": 228.64,
+        "reference_time": 1796418156,
+        "previous_close": 231.35,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:11.023968+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "INCY",
+    "quote_currency": "USD",
+    "marketcap_raw": 24535318528.0,
+    "shares_outstanding": 203832492.0,
+    "reference_price": 120.37,
+    "reference_time": 1796418000,
+    "previous_close": 117.36,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:29.534467+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "INCY",
+        "quote_currency": "USD",
+        "marketcap_raw": 24535318528.0,
+        "shares_outstanding": 203832492.0,
+        "reference_price": 120.37,
+        "reference_time": 1796418000,
+        "previous_close": 117.36,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:29.534467+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "INDXA.MC",
+    "quote_currency": "EUR",
+    "marketcap_raw": 247009792.0,
+    "shares_outstanding": 14529988.0,
+    "reference_price": 17.0,
+    "reference_time": 1796398957,
+    "previous_close": 17.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:11.474849+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "INDXA.MC",
+        "quote_currency": "EUR",
+        "marketcap_raw": 247009792.0,
+        "shares_outstanding": 14529988.0,
+        "reference_price": 17.0,
+        "reference_time": 1796398957,
+        "previous_close": 17.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:11.474849+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "INOD",
+    "quote_currency": "USD",
+    "marketcap_raw": 1079009920.0,
+    "shares_outstanding": 34412692.0,
+    "reference_price": 31.355,
+    "reference_time": 1796418001,
+    "previous_close": 34.27,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:11.939248+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "INOD",
+        "quote_currency": "USD",
+        "marketcap_raw": 1079009920.0,
+        "shares_outstanding": 34412692.0,
+        "reference_price": 31.355,
+        "reference_time": 1796418001,
+        "previous_close": 34.27,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:11.939248+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "KLAC",
+    "quote_currency": "USD",
+    "marketcap_raw": 189776478208.0,
+    "shares_outstanding": 1302962435.0,
+    "reference_price": 145.65,
+    "reference_time": 1796418001,
+    "previous_close": 154.29,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:12.324197+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "KLAC",
+        "quote_currency": "USD",
+        "marketcap_raw": 189776478208.0,
+        "shares_outstanding": 1302962435.0,
+        "reference_price": 145.65,
+        "reference_time": 1796418001,
+        "previous_close": 154.29,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:12.324197+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "KNSA",
+    "quote_currency": "USD",
+    "marketcap_raw": 8556851200.0,
+    "shares_outstanding": 48836965.0,
+    "reference_price": 108.905,
+    "reference_time": 1796418000,
+    "previous_close": 105.1,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:29.995437+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "KNSA",
+        "quote_currency": "USD",
+        "marketcap_raw": 8556851200.0,
+        "shares_outstanding": 48836965.0,
+        "reference_price": 108.905,
+        "reference_time": 1796418000,
+        "previous_close": 105.1,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:29.995437+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "LDB.MI",
+    "quote_currency": "EUR",
+    "marketcap_raw": 126344944.0,
+    "shares_outstanding": 9499620.0,
+    "reference_price": 13.3,
+    "reference_time": 1796315391,
+    "previous_close": 13.3,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:30.359091+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "LDB.MI",
+        "quote_currency": "EUR",
+        "marketcap_raw": 126344944.0,
+        "shares_outstanding": 9499620.0,
+        "reference_price": 13.3,
+        "reference_time": 1796315391,
+        "previous_close": 13.3,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:30.359091+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "LIFX",
+    "quote_currency": "USD",
+    "marketcap_raw": 3289345536.0,
+    "shares_outstanding": 245290489.0,
+    "reference_price": 13.41,
+    "reference_time": 1796418000,
+    "previous_close": 13.41,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:12.765505+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "LIFX",
+        "quote_currency": "USD",
+        "marketcap_raw": 3289345536.0,
+        "shares_outstanding": 245290489.0,
+        "reference_price": 13.41,
+        "reference_time": 1796418000,
+        "previous_close": 13.41,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:12.765505+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "LITE",
+    "quote_currency": "USD",
+    "marketcap_raw": 52404088832.0,
+    "shares_outstanding": 90684914.0,
+    "reference_price": 577.87,
+    "reference_time": 1796418001,
+    "previous_close": 612.64,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:40.229004+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "LITE",
+        "quote_currency": "USD",
+        "marketcap_raw": 52404088832.0,
+        "shares_outstanding": 90684914.0,
+        "reference_price": 577.87,
+        "reference_time": 1796418001,
+        "previous_close": 612.64,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:40.229004+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "LLY",
+    "quote_currency": "USD",
+    "marketcap_raw": 1268483227648.0,
+    "shares_outstanding": 890745031.0,
+    "reference_price": 1424.07,
+    "reference_time": 1796418177,
+    "previous_close": 1390.95,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T08:35:52.995423+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "LLY",
+        "quote_currency": "USD",
+        "marketcap_raw": 1268483227648.0,
+        "shares_outstanding": 890745031.0,
+        "reference_price": 1424.07,
+        "reference_time": 1796418177,
+        "previous_close": 1390.95,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T08:35:52.995423+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "MAMA",
+    "quote_currency": "USD",
+    "marketcap_raw": 536066720.0,
+    "shares_outstanding": 47147469.0,
+    "reference_price": 11.37,
+    "reference_time": 1796418001,
+    "previous_close": 11.41,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:36.970165+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "MAMA",
+        "quote_currency": "USD",
+        "marketcap_raw": 536066720.0,
+        "shares_outstanding": 47147469.0,
+        "reference_price": 11.37,
+        "reference_time": 1796418001,
+        "previous_close": 11.41,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:36.970165+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "MOD",
+    "quote_currency": "USD",
+    "marketcap_raw": 7585348608.0,
+    "shares_outstanding": 53196918.0,
+    "reference_price": 142.59,
+    "reference_time": 1796418030,
+    "previous_close": 148.01,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:37.438079+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "MOD",
+        "quote_currency": "USD",
+        "marketcap_raw": 7585348608.0,
+        "shares_outstanding": 53196918.0,
+        "reference_price": 142.59,
+        "reference_time": 1796418030,
+        "previous_close": 148.01,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:37.438079+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "MTSI",
+    "quote_currency": "USD",
+    "marketcap_raw": 17380864000.0,
+    "shares_outstanding": 76787562.0,
+    "reference_price": 226.35,
+    "reference_time": 1796418001,
+    "previous_close": 247.85,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:40.613885+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "MTSI",
+        "quote_currency": "USD",
+        "marketcap_raw": 17380864000.0,
+        "shares_outstanding": 76787562.0,
+        "reference_price": 226.35,
+        "reference_time": 1796418001,
+        "previous_close": 247.85,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:40.613885+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "MU",
+    "quote_currency": "USD",
+    "marketcap_raw": 825188024320.0,
+    "shares_outstanding": 1134934313.0,
+    "reference_price": 727.08,
+    "reference_time": 1796418001,
+    "previous_close": 761.1,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:30.950049+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "MU",
+        "quote_currency": "USD",
+        "marketcap_raw": 825188024320.0,
+        "shares_outstanding": 1134934313.0,
+        "reference_price": 727.08,
+        "reference_time": 1796418001,
+        "previous_close": 761.1,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:30.950049+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "NEM.DE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 6386640896.0,
+    "shares_outstanding": 115490794.0,
+    "reference_price": 55.3,
+    "reference_time": 1796402126,
+    "previous_close": 53.7,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:31.392139+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "NEM.DE",
+        "quote_currency": "EUR",
+        "marketcap_raw": 6386640896.0,
+        "shares_outstanding": 115490794.0,
+        "reference_price": 55.3,
+        "reference_time": 1796402126,
+        "previous_close": 53.7,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:31.392139+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "NFLX",
+    "quote_currency": "USD",
+    "marketcap_raw": 238084784128.0,
+    "shares_outstanding": 4106325903.0,
+    "reference_price": 57.98,
+    "reference_time": 1796418001,
+    "previous_close": 59.78,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:13.204846+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "NFLX",
+        "quote_currency": "USD",
+        "marketcap_raw": 238084784128.0,
+        "shares_outstanding": 4106325903.0,
+        "reference_price": 57.98,
+        "reference_time": 1796418001,
+        "previous_close": 59.78,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:13.204846+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "NVDA",
+    "quote_currency": "USD",
+    "marketcap_raw": 3351845011456.0,
+    "shares_outstanding": 24147000000.0,
+    "reference_price": 138.81,
+    "reference_time": 1796418001,
+    "previous_close": 150.57,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:40.946078+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "NVDA",
+        "quote_currency": "USD",
+        "marketcap_raw": 3351845011456.0,
+        "shares_outstanding": 24147000000.0,
+        "reference_price": 138.81,
+        "reference_time": 1796418001,
+        "previous_close": 150.57,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:40.946078+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "NWG.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 4049999872.0,
+    "shares_outstanding": 45000001.0,
+    "reference_price": 90.0,
+    "reference_time": 1796399971,
+    "previous_close": 90.2,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:31.757334+00:00",
+    "fx_provenance": {
+      "source_currency": "PLN",
+      "destination_currency": "PLN",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "NWG.WA",
+        "quote_currency": "PLN",
+        "marketcap_raw": 4049999872.0,
+        "shares_outstanding": 45000001.0,
+        "reference_price": 90.0,
+        "reference_time": 1796399971,
+        "previous_close": 90.2,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:31.757334+00:00",
+        "fx_provenance": {
+          "source_currency": "PLN",
+          "destination_currency": "PLN",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PDEX",
+    "quote_currency": "USD",
+    "marketcap_raw": 224064064.0,
+    "shares_outstanding": 3200001.0,
+    "reference_price": 70.02,
+    "reference_time": 1796418000,
+    "previous_close": 69.38,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:13.617286+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PDEX",
+        "quote_currency": "USD",
+        "marketcap_raw": 224064064.0,
+        "shares_outstanding": 3200001.0,
+        "reference_price": 70.02,
+        "reference_time": 1796418000,
+        "previous_close": 69.38,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:13.617286+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PEGA",
+    "quote_currency": "USD",
+    "marketcap_raw": 4787159040.0,
+    "shares_outstanding": 163663545.0,
+    "reference_price": 29.25,
+    "reference_time": 1796418000,
+    "previous_close": 29.14,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:14.018452+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PEGA",
+        "quote_currency": "USD",
+        "marketcap_raw": 4787159040.0,
+        "shares_outstanding": 163663545.0,
+        "reference_price": 29.25,
+        "reference_time": 1796418000,
+        "previous_close": 29.14,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:14.018452+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PENG",
+    "quote_currency": "USD",
+    "marketcap_raw": 2655008768.0,
+    "shares_outstanding": 60616641.0,
+    "reference_price": 43.8,
+    "reference_time": 1796418000,
+    "previous_close": 46.39,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:41.378318+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PENG",
+        "quote_currency": "USD",
+        "marketcap_raw": 2655008768.0,
+        "shares_outstanding": 60616641.0,
+        "reference_price": 43.8,
+        "reference_time": 1796418000,
+        "previous_close": 46.39,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:41.378318+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PGNY",
+    "quote_currency": "USD",
+    "marketcap_raw": 2792706816.0,
+    "shares_outstanding": 73647334.0,
+    "reference_price": 37.92,
+    "reference_time": 1796418000,
+    "previous_close": 36.78,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:14.343782+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PGNY",
+        "quote_currency": "USD",
+        "marketcap_raw": 2792706816.0,
+        "shares_outstanding": 73647334.0,
+        "reference_price": 37.92,
+        "reference_time": 1796418000,
+        "previous_close": 36.78,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:14.343782+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PLEJD.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 10594768896.0,
+    "shares_outstanding": 11331304.0,
+    "reference_price": 935.0,
+    "reference_time": 1790782182,
+    "previous_close": 967.5,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:14.761964+00:00",
+    "fx_provenance": {
+      "source_currency": "SEK",
+      "destination_currency": "SEK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PLEJD.ST",
+        "quote_currency": "SEK",
+        "marketcap_raw": 10594768896.0,
+        "shares_outstanding": 11331304.0,
+        "reference_price": 935.0,
+        "reference_time": 1790782182,
+        "previous_close": 967.5,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:14.761964+00:00",
+        "fx_provenance": {
+          "source_currency": "SEK",
+          "destination_currency": "SEK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "PLTR",
+    "quote_currency": "USD",
+    "marketcap_raw": 428697812992.0,
+    "shares_outstanding": 2306705341.0,
+    "reference_price": 177.92,
+    "reference_time": 1796418000,
+    "previous_close": 181.77,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:32.406376+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "PLTR",
+        "quote_currency": "USD",
+        "marketcap_raw": 428697812992.0,
+        "shares_outstanding": 2306705341.0,
+        "reference_price": 177.92,
+        "reference_time": 1796418000,
+        "previous_close": 181.77,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:32.406376+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "RHM.DE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 37343784960.0,
+    "shares_outstanding": 46668063.0,
+    "reference_price": 800.2,
+    "reference_time": 1796402170,
+    "previous_close": 765.4,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:32.783085+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "RHM.DE",
+        "quote_currency": "EUR",
+        "marketcap_raw": 37343784960.0,
+        "shares_outstanding": 46668063.0,
+        "reference_price": 800.2,
+        "reference_time": 1796402170,
+        "previous_close": 765.4,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:32.783085+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SANM",
+    "quote_currency": "USD",
+    "marketcap_raw": 8125369344.0,
+    "shares_outstanding": 52782702.0,
+    "reference_price": 153.94,
+    "reference_time": 1796418000,
+    "previous_close": 165.65,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:41.822952+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SANM",
+        "quote_currency": "USD",
+        "marketcap_raw": 8125369344.0,
+        "shares_outstanding": 52782702.0,
+        "reference_price": 153.94,
+        "reference_time": 1796418000,
+        "previous_close": 165.65,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:41.822952+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SECT-B.ST",
+    "quote_currency": "SEK",
+    "marketcap_raw": 78685396992.0,
+    "shares_outstanding": 179564029.0,
+    "reference_price": 408.4,
+    "reference_time": 1796401799,
+    "previous_close": 405.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:42.261016+00:00",
+    "fx_provenance": {
+      "source_currency": "SEK",
+      "destination_currency": "SEK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SECT-B.ST",
+        "quote_currency": "SEK",
+        "marketcap_raw": 78685396992.0,
+        "shares_outstanding": 179564029.0,
+        "reference_price": 408.4,
+        "reference_time": 1796401799,
+        "previous_close": 405.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:42.261016+00:00",
+        "fx_provenance": {
+          "source_currency": "SEK",
+          "destination_currency": "SEK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:14.762173+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SEI",
+    "quote_currency": "USD",
+    "marketcap_raw": 7260892672.0,
+    "shares_outstanding": 69470966.0,
+    "reference_price": 72.71,
+    "reference_time": 1796418002,
+    "previous_close": 74.71,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:33.163662+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SEI",
+        "quote_currency": "USD",
+        "marketcap_raw": 7260892672.0,
+        "shares_outstanding": 69470966.0,
+        "reference_price": 72.71,
+        "reference_time": 1796418002,
+        "previous_close": 74.71,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:33.163662+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SENSO.HE",
+    "quote_currency": "EUR",
+    "marketcap_raw": 2318856704.0,
+    "shares_outstanding": 97512900.0,
+    "reference_price": 23.78,
+    "reference_time": 1796401794,
+    "previous_close": 22.4,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:33.595287+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SENSO.HE",
+        "quote_currency": "EUR",
+        "marketcap_raw": 2318856704.0,
+        "shares_outstanding": 97512900.0,
+        "reference_price": 23.78,
+        "reference_time": 1796401794,
+        "previous_close": 22.4,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:33.595287+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SGN.WA",
+    "quote_currency": "PLN",
+    "marketcap_raw": 2068580736.0,
+    "shares_outstanding": 22756664.0,
+    "reference_price": 90.9,
+    "reference_time": 1796399306,
+    "previous_close": 90.4,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:15.064307+00:00",
+    "fx_provenance": {
+      "source_currency": "PLN",
+      "destination_currency": "PLN",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SGN.WA",
+        "quote_currency": "PLN",
+        "marketcap_raw": 2068580736.0,
+        "shares_outstanding": 22756664.0,
+        "reference_price": 90.9,
+        "reference_time": 1796399306,
+        "previous_close": 90.4,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:15.064307+00:00",
+        "fx_provenance": {
+          "source_currency": "PLN",
+          "destination_currency": "PLN",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:15.064383+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SIMO",
+    "quote_currency": "USD",
+    "marketcap_raw": 5358857216.0,
+    "shares_outstanding": 33908235.0,
+    "reference_price": 158.04,
+    "reference_time": 1796418000,
+    "previous_close": 167.84,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:33.903875+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SIMO",
+        "quote_currency": "USD",
+        "marketcap_raw": 5358857216.0,
+        "shares_outstanding": 33908235.0,
+        "reference_price": 158.04,
+        "reference_time": 1796418000,
+        "previous_close": 167.84,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:33.903875+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SLYG.F",
+    "quote_currency": "EUR",
+    "marketcap_raw": 1183905408.0,
+    "shares_outstanding": 18158060.0,
+    "reference_price": 65.2,
+    "reference_time": 1796417236,
+    "previous_close": 64.5,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:15.500705+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SLYG.F",
+        "quote_currency": "EUR",
+        "marketcap_raw": 1183905408.0,
+        "shares_outstanding": 18158060.0,
+        "reference_price": 65.2,
+        "reference_time": 1796417236,
+        "previous_close": 64.5,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:15.500705+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SMCI",
+    "quote_currency": "USD",
+    "marketcap_raw": 16170848256.0,
+    "shares_outstanding": 659227367.0,
+    "reference_price": 24.53,
+    "reference_time": 1796418001,
+    "previous_close": 25.93,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:42.672569+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SMCI",
+        "quote_currency": "USD",
+        "marketcap_raw": 16170848256.0,
+        "shares_outstanding": 659227367.0,
+        "reference_price": 24.53,
+        "reference_time": 1796418001,
+        "previous_close": 25.93,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:42.672569+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SMTC",
+    "quote_currency": "USD",
+    "marketcap_raw": 9880624128.0,
+    "shares_outstanding": 93770756.0,
+    "reference_price": 105.37,
+    "reference_time": 1796418001,
+    "previous_close": 113.37,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:43.111572+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SMTC",
+        "quote_currency": "USD",
+        "marketcap_raw": 9880624128.0,
+        "shares_outstanding": 93770756.0,
+        "reference_price": 105.37,
+        "reference_time": 1796418001,
+        "previous_close": 113.37,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:43.111572+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "SNDK",
+    "quote_currency": "USD",
+    "marketcap_raw": 116631740416.0,
+    "shares_outstanding": 1138314920.0,
+    "reference_price": 102.46,
+    "reference_time": 1796418000,
+    "previous_close": 101.12,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:43.523583+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "SNDK",
+        "quote_currency": "USD",
+        "marketcap_raw": 116631740416.0,
+        "shares_outstanding": 1138314920.0,
+        "reference_price": 102.46,
+        "reference_time": 1796418000,
+        "previous_close": 101.12,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:43.523583+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "STRL",
+    "quote_currency": "USD",
+    "marketcap_raw": 9197429760.0,
+    "shares_outstanding": 30502537.0,
+    "reference_price": 301.53,
+    "reference_time": 1796418001,
+    "previous_close": 325.08,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:34.347636+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "STRL",
+        "quote_currency": "USD",
+        "marketcap_raw": 9197429760.0,
+        "shares_outstanding": 30502537.0,
+        "reference_price": 301.53,
+        "reference_time": 1796418001,
+        "previous_close": 325.08,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:34.347636+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "STX",
+    "quote_currency": "USD",
+    "marketcap_raw": 124679225344.0,
+    "shares_outstanding": 229561109.0,
+    "reference_price": 543.12,
+    "reference_time": 1796418000,
+    "previous_close": 581.69,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:43.975330+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "STX",
+        "quote_currency": "USD",
+        "marketcap_raw": 124679225344.0,
+        "shares_outstanding": 229561109.0,
+        "reference_price": 543.12,
+        "reference_time": 1796418000,
+        "previous_close": 581.69,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:43.975330+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "TASE.TA",
+    "quote_currency": "ILA",
+    "marketcap_raw": 13304974336.0,
+    "shares_outstanding": 92717591.0,
+    "reference_price": 14350.0,
+    "reference_time": 1796384688,
+    "previous_close": 14350.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:34.783819+00:00",
+    "fx_provenance": {
+      "source_currency": "ILA",
+      "destination_currency": "ILA",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:34.783983+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "TASE.TA",
+        "quote_currency": "ILA",
+        "marketcap_raw": 13304974336.0,
+        "shares_outstanding": 92717591.0,
+        "reference_price": 14350.0,
+        "reference_time": 1796384688,
+        "previous_close": 14350.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:34.783819+00:00",
+        "fx_provenance": {
+          "source_currency": "ILA",
+          "destination_currency": "ILA",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:34.783983+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "TEA.AX",
+    "quote_currency": "AUD",
+    "marketcap_raw": 2541282048.0,
+    "shares_outstanding": 281738547.0,
+    "reference_price": 9.02,
+    "reference_time": 1796361007,
+    "previous_close": 9.15,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:15.928915+00:00",
+    "fx_provenance": {
+      "source_currency": "AUD",
+      "destination_currency": "AUD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:15.929041+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "TEA.AX",
+        "quote_currency": "AUD",
+        "marketcap_raw": 2541282048.0,
+        "shares_outstanding": 281738547.0,
+        "reference_price": 9.02,
+        "reference_time": 1796361007,
+        "previous_close": 9.15,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:15.928915+00:00",
+        "fx_provenance": {
+          "source_currency": "AUD",
+          "destination_currency": "AUD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:15.929041+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "THEON.AS",
+    "quote_currency": "EUR",
+    "marketcap_raw": 3421787392.0,
+    "shares_outstanding": 77591549.0,
+    "reference_price": 44.1,
+    "reference_time": 1796402118,
+    "previous_close": 44.08,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:06.286713+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "THEON.AS",
+        "quote_currency": "EUR",
+        "marketcap_raw": 3421787392.0,
+        "shares_outstanding": 77591549.0,
+        "reference_price": 44.1,
+        "reference_time": 1796402118,
+        "previous_close": 44.08,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:06.286713+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "TPRO.MI",
+    "quote_currency": "EUR",
+    "marketcap_raw": 12460614656.0,
+    "shares_outstanding": 640319348.0,
+    "reference_price": 19.46,
+    "reference_time": 1796402295,
+    "previous_close": 20.26,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:16.356500+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "TPRO.MI",
+        "quote_currency": "EUR",
+        "marketcap_raw": 12460614656.0,
+        "shares_outstanding": 640319348.0,
+        "reference_price": 19.46,
+        "reference_time": 1796402295,
+        "previous_close": 20.26,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:16.356500+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "UBER",
+    "quote_currency": "USD",
+    "marketcap_raw": 131824934912.0,
+    "shares_outstanding": 2041898070.0,
+    "reference_price": 64.56,
+    "reference_time": 1796418002,
+    "previous_close": 65.34,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:06.679756+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "UBER",
+        "quote_currency": "USD",
+        "marketcap_raw": 131824934912.0,
+        "shares_outstanding": 2041898070.0,
+        "reference_price": 64.56,
+        "reference_time": 1796418002,
+        "previous_close": 65.34,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:06.679756+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "VICR",
+    "quote_currency": "USD",
+    "marketcap_raw": 6495415296.0,
+    "shares_outstanding": 34430882.0,
+    "reference_price": 140.75,
+    "reference_time": 1796418000,
+    "previous_close": 156.99,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:35.182268+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "VICR",
+        "quote_currency": "USD",
+        "marketcap_raw": 6495415296.0,
+        "shares_outstanding": 34430882.0,
+        "reference_price": 140.75,
+        "reference_time": 1796418000,
+        "previous_close": 156.99,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:35.182268+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "VNP.TO",
+    "quote_currency": "CAD",
+    "marketcap_raw": 3199898880.0,
+    "shares_outstanding": 89935323.0,
+    "reference_price": 35.58,
+    "reference_time": 1796418000,
+    "previous_close": 35.66,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:07.113519+00:00",
+    "fx_provenance": {
+      "source_currency": "CAD",
+      "destination_currency": "CAD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "VNP.TO",
+        "quote_currency": "CAD",
+        "marketcap_raw": 3199898880.0,
+        "shares_outstanding": 89935323.0,
+        "reference_price": 35.58,
+        "reference_time": 1796418000,
+        "previous_close": 35.66,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:07.113519+00:00",
+        "fx_provenance": {
+          "source_currency": "CAD",
+          "destination_currency": "CAD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:07.113668+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "VRT",
+    "quote_currency": "USD",
+    "marketcap_raw": 73754468352.0,
+    "shares_outstanding": 385060421.0,
+    "reference_price": 191.54,
+    "reference_time": 1796418003,
+    "previous_close": 205.54,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:16.685045+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "VRT",
+        "quote_currency": "USD",
+        "marketcap_raw": 73754468352.0,
+        "shares_outstanding": 385060421.0,
+        "reference_price": 191.54,
+        "reference_time": 1796418003,
+        "previous_close": 205.54,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:16.685045+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "VSEC",
+    "quote_currency": "USD",
+    "marketcap_raw": 5417491456.0,
+    "shares_outstanding": 28071358.0,
+    "reference_price": 192.99,
+    "reference_time": 1796418000,
+    "previous_close": 194.48,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:17.121434+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "VSEC",
+        "quote_currency": "USD",
+        "marketcap_raw": 5417491456.0,
+        "shares_outstanding": 28071358.0,
+        "reference_price": 192.99,
+        "reference_time": 1796418000,
+        "previous_close": 194.48,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:17.121434+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "VYT.MC",
+    "quote_currency": "EUR",
+    "marketcap_raw": 94805160.0,
+    "shares_outstanding": 7524219.0,
+    "reference_price": 12.6,
+    "reference_time": 1796402123,
+    "previous_close": 12.9,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:17.557151+00:00",
+    "fx_provenance": {
+      "source_currency": "EUR",
+      "destination_currency": "EUR",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "VYT.MC",
+        "quote_currency": "EUR",
+        "marketcap_raw": 94805160.0,
+        "shares_outstanding": 7524219.0,
+        "reference_price": 12.6,
+        "reference_time": 1796402123,
+        "previous_close": 12.9,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:17.557151+00:00",
+        "fx_provenance": {
+          "source_currency": "EUR",
+          "destination_currency": "EUR",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:06.287097+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "WDC",
+    "quote_currency": "USD",
+    "marketcap_raw": 118151397376.0,
+    "shares_outstanding": 374323269.0,
+    "reference_price": 315.64,
+    "reference_time": 1796418001,
+    "previous_close": 329.605,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:44.402976+00:00",
+    "fx_provenance": {
+      "source_currency": "USD",
+      "destination_currency": "USD",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "WDC",
+        "quote_currency": "USD",
+        "marketcap_raw": 118151397376.0,
+        "shares_outstanding": 374323269.0,
+        "reference_price": 315.64,
+        "reference_time": 1796418001,
+        "previous_close": 329.605,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:44.402976+00:00",
+        "fx_provenance": {
+          "source_currency": "USD",
+          "destination_currency": "USD",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T08:35:52.117535+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "ticker": "ZEAL.CO",
+    "quote_currency": "DKK",
+    "marketcap_raw": 16105084928.0,
+    "shares_outstanding": 66330663.0,
+    "reference_price": 242.8,
+    "reference_time": 1796399996,
+    "previous_close": 241.0,
+    "market_state": "CLOSED",
+    "retrieved_utc": "2026-12-06T09:58:35.599146+00:00",
+    "fx_provenance": {
+      "source_currency": "DKK",
+      "destination_currency": "DKK",
+      "rate": 1.0,
+      "raw_rate": 1.0,
+      "pair": null,
+      "inverse": false,
+      "source_date": null,
+      "required_date": null,
+      "retrieved_utc": "2026-12-06T09:58:35.599325+00:00",
+      "validation_method": "currency_identity"
+    },
+    "observations": [
+      {
+        "date": "2026-12-06",
+        "ticker": "ZEAL.CO",
+        "quote_currency": "DKK",
+        "marketcap_raw": 16105084928.0,
+        "shares_outstanding": 66330663.0,
+        "reference_price": 242.8,
+        "reference_time": 1796399996,
+        "previous_close": 241.0,
+        "market_state": "CLOSED",
+        "retrieved_utc": "2026-12-06T09:58:35.599146+00:00",
+        "fx_provenance": {
+          "source_currency": "DKK",
+          "destination_currency": "DKK",
+          "rate": 1.0,
+          "raw_rate": 1.0,
+          "pair": null,
+          "inverse": false,
+          "source_date": null,
+          "required_date": null,
+          "retrieved_utc": "2026-12-06T09:58:35.599325+00:00",
+          "validation_method": "currency_identity"
+        }
+      }
+    ]
   }
 ]
