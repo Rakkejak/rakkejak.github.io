@@ -281,7 +281,47 @@
 <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=15043" target="_blank" rel="noopener noreferrer">A Comparison of Dividend, Cash Flow, and Earnings Approaches to Equity Valuation ↗</a><span>Stephen H. Penman &amp; Theodore Sougiannis · 1998</span></li>
 </ul></section>
 </div></section>
-<section id="audit" class="tabpanel" aria-label="Trade History & Audit Trail" hidden><div class="panel audit-panel"><div class="audit-intro"><div><h2>Trade History &amp; Audit Trail</h2><p class="desc">Executed transactions, pending signals and the portfolio's rules-based record.</p></div><a class="donate" style="width:auto;padding:9px 12px" href="#dashboard" id="backdash">← Fund Dashboard</a></div><div class="tablewrap"><table><thead><tr><th>Execution / signal</th><th>Action</th><th>Company / ticker</th><th class="num">Amount (EUR)</th><th>Audit detail</th></tr></thead><tbody id="trades"><tr><td colspan="5">Loading transaction history…</td></tr></tbody></table></div><div class="notice">Pending orders are <strong>not executed transactions</strong> and will not trigger email alerts. Trades are recorded after an eligible completed market close, never backdated.</div></div></section>
+<section id="audit" class="tabpanel" aria-label="Trade History & Audit Trail" hidden><div class="panel audit-panel"><div class="audit-intro"><div><h2>Trade History &amp; Audit Trail</h2><p class="desc">Executed transactions, pending signals and the portfolio's rules-based record.</p></div><a class="donate" style="width:auto;padding:9px 12px" href="#dashboard" id="backdash">← Fund Dashboard</a></div><div class="tablewrap"><table><thead><tr><th>Execution / signal</th><th>Action</th><th>Company / ticker</th><th class="num">Amount (EUR)</th><th>Audit detail</th></tr></thead><tbody id="trades"><tr><td colspan="5">Loading transaction history…</td></tr></tbody></table></div><div class="notice">Pending orders are <strong>not executed transactions</strong> and will not trigger email alerts. Trades are recorded after an eligible completed market close, never backdated.</div>
+<div style="margin-top:28px">
+<h2>BUY Signal Validation</h2>
+
+<p class="desc">
+New BUY signals are validated against the original
+valuation criteria at the scheduled execution close.
+Pending signals are not executed transactions.
+</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr>
+<th>Signal date</th>
+<th>Execution date</th>
+<th>Ticker</th>
+<th class="num">Closing cap</th>
+<th class="num">Maximum cap</th>
+<th class="num">OI / EV</th>
+<th class="num">Premium</th>
+<th>Decision</th>
+<th>Audit detail</th>
+</tr>
+</thead>
+<tbody id="buy-validation">
+<tr>
+<td colspan="9">Loading validation history...</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<div class="notice">
+Market capitalizations are expressed in millions
+of the original valuation model currency.
+A BUY validation is not itself proof of execution;
+executed transactions are listed above.
+</div>
+</div>
+</div></section>
 <footer class="footer">Rakkejak Fund · Independent hypothetical investment research · <a href="mailto:contact@rakkejak.be">Contact</a> · <span id="xirrnote"></span><br>Past performance is not predictive. No transaction commissions or cash interest are modeled.</footer>
 </main>
 <script>
@@ -297,7 +337,127 @@ function statusClass(s){return s==='GROEN'?'green':s==='BLAUW_GEEL'?'blue':'othe
 function drawPositions(){if(!currentData)return;const all=currentData.positions||[];const query=$('search').value.trim().toLowerCase(),fil=$('filter').value,sort=$('sort').value;let rows=all.filter(p=>(!query||(String(p.company||'')+' '+String(p.ticker||'')).toLowerCase().includes(query))&&(fil==='all'||statusClass(p.status)===fil));rows.sort((a,b)=>sort==='gain'?(b.return_pct??-1e9)-(a.return_pct??-1e9):sort==='value'?(b.value_eur??-1e9)-(a.value_eur??-1e9):sort==='date'?String(b.date||'').localeCompare(String(a.date||'')):String(a.company||a.ticker||'').localeCompare(String(b.company||b.ticker||'')));const countPages=Math.max(1,Math.ceil(rows.length/PAGE_SIZE));page=Math.min(page,countPages-1);const shown=rows.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE);$('positions').innerHTML=shown.length?shown.map(p=>{let klass=statusClass(p.status),st=esc(statusLabel(p.status)),weight=(Number.isFinite(p.value_eur)&&currentData.summary?.value_eur>0)?(p.value_eur/currentData.summary.value_eur*100).toFixed(2)+'%':'—';return '<tr><td><div class="company-cell"><span class="company-icon">▥</span><div><strong>'+esc(p.company||p.ticker)+'</strong><br><span class="ticker">'+esc(p.ticker)+'</span></div></div></td><td>'+esc(p.date)+'</td><td class="num">'+fmt(p.invested_eur)+'</td><td class="num">'+fmt(p.value_eur)+'</td><td class="num">'+fmt(p.buy_eur)+'</td><td class="num">'+fmt(p.current_price_eur)+'</td><td class="num">'+localPrice(p.current_price_local,p.currency)+'</td><td class="num '+(p.return_pct>=0?'positive':'negative')+'">'+pcent(p.return_pct)+'</td><td class="num">'+weight+'</td><td><span class="badge '+(klass==='blue'?'blue':klass==='other'?'gray':'')+'">'+st+'</span></td></tr>'}).join(''):'<tr><td colspan="10" style="text-align:center;padding:30px">No matching positions.</td></tr>';$('showing').textContent=rows.length?'Showing '+(page*PAGE_SIZE+1)+'–'+Math.min((page+1)*PAGE_SIZE,rows.length)+' of '+rows.length+' positions':'Showing 0 positions';$('pages').innerHTML='<button type="button" id="prevpage" '+(page===0?'disabled':'')+' aria-label="Previous page">‹</button>'+Array.from({length:countPages},(_,i)=>'<button type="button" data-page="'+i+'" class="'+(page===i?'selected':'')+'">'+(i+1)+'</button>').join('')+'<button type="button" id="nextpage" '+(page===countPages-1?'disabled':'')+' aria-label="Next page">›</button>';$('prevpage').onclick=()=>{page--;drawPositions()};$('nextpage').onclick=()=>{page++;drawPositions()};$('pages').querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>{page=Number(b.dataset.page);drawPositions()})}
 ['search','filter','sort'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{page=0;drawPositions()}));document.querySelectorAll('[data-range]').forEach(b=>b.addEventListener('click',()=>{activeRange=b.dataset.range;document.querySelectorAll('[data-range]').forEach(c=>c.classList.toggle('selected',c===b));if(currentData)chart(currentData.curves||[])}));
 function drawTrades(d){const orders=d.transactions||[],pending=d.pending_orders||[];let trades=[...orders.map(t=>({...t,pending:false})),...pending.map(t=>({...t,date:t.signal_date,pending:true}))].sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));$('trades').innerHTML=trades.length?trades.map(t=>'<tr><td>'+esc(t.date||'—')+'</td><td><span class="badge '+(t.pending?'gray':'')+'">'+(t.pending?'PENDING ':'')+esc(t.side||'SIGNAL')+'</span></td><td>'+esc(t.company||t.ticker)+'</td><td class="num">'+fmt(t.amount_eur)+'</td><td>'+esc(t.pending?'Awaiting eligible completed close':'Signal date: '+(t.signal_date||'—'))+'</td></tr>').join(''):'<tr><td colspan="5" style="text-align:center;padding:30px">No trades or pending signals recorded.</td></tr>'}
-async function load(){try{const res=await fetch('./data.json?d='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);const d=await res.json();currentData=d;const s=d.summary||{},n=(d.positions||[]).length;$('invested').textContent=fmt(s.invested_eur);$('value').textContent=fmt(s.value_eur);$('cash').textContent=fmt(s.cash_eur);$('count').textContent=String(n);$('return').textContent=pcent(s.twr_pct);$('return-asof').textContent='Koersen t/m '+(d.asof||'—');$('return').className='metric-value '+(s.twr_pct>=0?'positive':'negative');$('cashhint').textContent=s.value_eur>0?(s.cash_eur/s.value_eur*100).toFixed(2)+'% of portfolio':'Available reserve';$('contribhint').textContent='Simulated external capital added';$('updated').textContent='Market data as of '+(d.asof||'—')+' · '+n+' positions · Simulated portfolio';$('xirrnote').textContent=Number.isFinite(s.xirr_pct)?'Annualized XIRR: '+pcent(s.xirr_pct):'Annualized XIRR unavailable — requires at least 365 days of investment history and a valid calculation.';drawPositions();drawTrades(d);chart(d.curves||[])}catch(err){$('updated').textContent='Fund data unavailable: '+err.message;$('plot').innerHTML='<div class="empty">Data unavailable. Serve this page together with its existing data.json file.</div>'}}
+
+function drawBuyValidation(d){
+
+    const audit = d.buy_marketcap_checks || {};
+    const pending = d.pending_orders || [];
+    const fills = new Set(
+        (d.transactions || []).map(t => t.id)
+    );
+
+    const rows = [];
+
+    for(const events of Object.values(audit)){
+
+        if(!Array.isArray(events)) continue;
+
+        for(const event of events){
+
+            const decision = event.decision || {};
+            const action = decision.action || 'REVIEW';
+
+            let label = action;
+
+            if(action === 'BUY'){
+                label = fills.has(event.order_id)
+                    ? 'BUY'
+                    : 'BUY VALIDATED';
+            }
+
+            if(
+                action === 'REVIEW' &&
+                [
+                    'Closing marketcap temporarily unavailable',
+                    'Current model temporarily unavailable'
+                ].includes(decision.reason)
+            ){
+                label = 'RETRY';
+            }
+
+            rows.push({
+                ...event,
+                ...decision,
+                label
+            });
+        }
+    }
+
+    for(const order of pending){
+
+        if(order.side !== 'BUY' || order.initial)
+            continue;
+
+        if((audit[order.id] || []).length)
+            continue;
+
+        rows.push({
+            ...order,
+            label: 'PENDING',
+            reason: 'Awaiting closing valuation'
+        });
+    }
+
+    rows.sort((a,b) =>
+        String(b.checked_on || b.signal_date || '')
+            .localeCompare(
+                String(a.checked_on || a.signal_date || '')
+            )
+    );
+
+    const cap = (n,c) =>
+        Number.isFinite(n)
+        ? new Intl.NumberFormat('en-IE',{
+            maximumFractionDigits:2
+          }).format(n) + 'm ' + esc(c || '')
+        : '—';
+
+    const pct = n =>
+        Number.isFinite(n)
+        ? (100*n).toFixed(2)+'%'
+        : '—';
+
+    $('buy-validation').innerHTML = rows.length
+        ? rows.map(r => {
+
+            const cls = r.label === 'BUY'
+                ? ''
+                : 'gray';
+
+            const detail = [
+                r.reason || '',
+                r.checked_on
+                    ? 'Checked: '+r.checked_on
+                    : ''
+            ].filter(Boolean).join(' · ');
+
+            return '<tr>'
+                +'<td>'+esc(r.signal_date || '—')+'</td>'
+                +'<td>'+esc(r.execution_date || '—')+'</td>'
+                +'<td>'+esc(r.ticker || '—')+'</td>'
+                +'<td class="num">'+cap(
+                    r.execution_marketcap_m,
+                    r.model_currency
+                )+'</td>'
+                +'<td class="num">'+cap(
+                    r.max_buy_marketcap_m,
+                    r.model_currency
+                )+'</td>'
+                +'<td class="num">'+pct(r.yield_live)+'</td>'
+                +'<td class="num">'+pct(r.premium_live)+'</td>'
+                +'<td><span class="badge '+cls+'">'
+                +esc(r.label)+'</span></td>'
+                +'<td>'+esc(detail || '—')+'</td>'
+                +'</tr>';
+
+        }).join('')
+        : '<tr><td colspan="9">'
+          +'No BUY validation records yet.'
+          +'</td></tr>';
+}
+
+
+async function load(){try{const res=await fetch('./data.json?d='+Date.now(),{cache:'no-store'});if(!res.ok)throw new Error('HTTP '+res.status);const d=await res.json();currentData=d;const s=d.summary||{},n=(d.positions||[]).length;$('invested').textContent=fmt(s.invested_eur);$('value').textContent=fmt(s.value_eur);$('cash').textContent=fmt(s.cash_eur);$('count').textContent=String(n);$('return').textContent=pcent(s.twr_pct);$('return-asof').textContent='Koersen t/m '+(d.asof||'—');$('return').className='metric-value '+(s.twr_pct>=0?'positive':'negative');$('cashhint').textContent=s.value_eur>0?(s.cash_eur/s.value_eur*100).toFixed(2)+'% of portfolio':'Available reserve';$('contribhint').textContent='Simulated external capital added';$('updated').textContent='Market data as of '+(d.asof||'—')+' · '+n+' positions · Simulated portfolio';$('xirrnote').textContent=Number.isFinite(s.xirr_pct)?'Annualized XIRR: '+pcent(s.xirr_pct):'Annualized XIRR unavailable — requires at least 365 days of investment history and a valid calculation.';drawPositions();drawTrades(d);drawBuyValidation(d);chart(d.curves||[])}catch(err){$('updated').textContent='Fund data unavailable: '+err.message;$('plot').innerHTML='<div class="empty">Data unavailable. Serve this page together with its existing data.json file.</div>'}}
 load();
 </script>
 <!-- START - We recommend to place the below code in footer or bottom of your website html  -->
