@@ -1,18 +1,18 @@
 {
-  "asof": "2026-12-08",
+  "asof": "2026-12-09",
   "name": "Rakkejak Fund",
   "summary": {
-    "invested_eur": 14990.93,
-    "value_eur": 14891.84,
-    "equity_eur": 14891.84,
+    "invested_eur": 15990.93,
+    "value_eur": 16187.41,
+    "equity_eur": 16187.41,
     "cash_eur": 0.0,
-    "return_pct": -0.00661009,
-    "twr_pct": -0.004651,
+    "return_pct": 0.01228719,
+    "twr_pct": 0.01510481,
     "xirr_pct": null,
-    "sp500_value_eur": 14885.48,
-    "world_value_eur": 15007.1,
-    "sp500_twr_pct": -0.00606039,
-    "world_twr_pct": 0.00228654,
+    "sp500_value_eur": 15900.94,
+    "world_value_eur": 16021.44,
+    "sp500_twr_pct": -0.00502794,
+    "world_twr_pct": 0.00324449,
     "dividends_eur": 9.07,
     "sale_proceeds_eur": 0.0,
     "realized_gain_eur": 0.0
@@ -24,11 +24,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 41.0,
-      "value_eur": 940.24,
-      "current_price_eur": 38.55,
-      "current_price_local": 38.55,
+      "value_eur": 920.73,
+      "current_price_eur": 37.75,
+      "current_price_local": 37.75,
       "currency": "EUR",
-      "return_pct": -0.0597561,
+      "return_pct": -0.07926829,
       "status": "GROEN"
     },
     {
@@ -37,11 +37,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 13.872011,
-      "value_eur": 1009.55,
-      "current_price_eur": 14.00451,
-      "current_price_local": 2441.0,
+      "value_eur": 1010.86,
+      "current_price_eur": 14.022652,
+      "current_price_local": 2449.0,
       "currency": "JPY",
-      "return_pct": 0.00955153,
+      "return_pct": 0.01085934,
       "status": "GROEN"
     },
     {
@@ -50,11 +50,11 @@
       "date": "2026-12-02",
       "invested_eur": 1000.0,
       "buy_eur": 2.664772,
-      "value_eur": 1065.73,
-      "current_price_eur": 2.839915,
-      "current_price_local": 495.0,
+      "value_eur": 1121.64,
+      "current_price_eur": 2.988903,
+      "current_price_local": 522.0,
       "currency": "JPY",
-      "return_pct": 0.06572537,
+      "return_pct": 0.12163575,
       "status": "GROEN"
     },
     {
@@ -63,11 +63,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 10.684888,
-      "value_eur": 1011.61,
-      "current_price_eur": 10.808888,
-      "current_price_local": 1884.0,
+      "value_eur": 1019.79,
+      "current_price_eur": 10.896328,
+      "current_price_local": 1903.0,
       "currency": "JPY",
-      "return_pct": 0.01160523,
+      "return_pct": 0.01978869,
       "status": "GROEN"
     },
     {
@@ -76,12 +76,12 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 11.414245,
-      "value_eur": 1025.58,
-      "current_price_eur": 11.706214,
-      "current_price_local": 51.799999,
+      "value_eur": 993.91,
+      "current_price_eur": 11.344771,
+      "current_price_local": 50.5,
       "currency": "PLN",
-      "return_pct": 0.02557936,
-      "status": "BLAUW_GEEL"
+      "return_pct": -0.00608655,
+      "status": "GROEN"
     },
     {
       "ticker": "BCRX",
@@ -89,11 +89,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 6.896386,
-      "value_eur": 965.67,
-      "current_price_eur": 6.659642,
-      "current_price_local": 7.24,
+      "value_eur": 983.5,
+      "current_price_eur": 6.782611,
+      "current_price_local": 7.37,
       "currency": "USD",
-      "return_pct": -0.03432872,
+      "return_pct": -0.01649774,
       "status": "GROEN"
     },
     {
@@ -102,11 +102,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 1.67876,
-      "value_eur": 930.37,
-      "current_price_eur": 1.561861,
-      "current_price_local": 16.8,
+      "value_eur": 929.47,
+      "current_price_eur": 1.560357,
+      "current_price_local": 16.72,
       "currency": "NOK",
-      "return_pct": -0.06963418,
+      "return_pct": -0.07053027,
       "status": "GROEN"
     },
     {
@@ -115,11 +115,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 6.457358,
-      "value_eur": 887.45,
-      "current_price_eur": 5.730603,
-      "current_price_local": 6.23,
+      "value_eur": 890.75,
+      "current_price_eur": 5.751875,
+      "current_price_local": 6.25,
       "currency": "USD",
-      "return_pct": -0.1125468,
+      "return_pct": -0.10925264,
       "status": "GROEN"
     },
     {
@@ -128,11 +128,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 12.155566,
-      "value_eur": 998.12,
-      "current_price_eur": 12.132689,
-      "current_price_local": 13.19,
+      "value_eur": 1004.67,
+      "current_price_eur": 12.212381,
+      "current_price_local": 13.27,
       "currency": "USD",
-      "return_pct": -0.00188195,
+      "return_pct": 0.00467404,
       "status": "GROEN"
     },
     {
@@ -141,11 +141,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 631.522358,
-      "value_eur": 968.82,
-      "current_price_eur": 611.831612,
-      "current_price_local": 665.150024,
+      "value_eur": 1077.04,
+      "current_price_eur": 680.17533,
+      "current_price_local": 739.080017,
       "currency": "USD",
-      "return_pct": -0.03117981,
+      "return_pct": 0.07704078,
       "status": "GROEN"
     },
     {
@@ -154,11 +154,24 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 17.939874,
-      "value_eur": 1108.54,
-      "current_price_eur": 19.887005,
-      "current_price_local": 88.0,
+      "value_eur": 1098.21,
+      "current_price_eur": 19.701711,
+      "current_price_local": 87.699997,
       "currency": "PLN",
-      "return_pct": 0.10853647,
+      "return_pct": 0.09820789,
+      "status": "GROEN"
+    },
+    {
+      "ticker": "PGY",
+      "company": "Pagaya Technologies",
+      "date": "2026-12-09",
+      "invested_eur": 1000.0,
+      "buy_eur": 14.255447,
+      "value_eur": 1000.0,
+      "current_price_eur": 14.255447,
+      "current_price_local": 15.49,
+      "currency": "USD",
+      "return_pct": 0.0,
       "status": "GROEN"
     },
     {
@@ -167,11 +180,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 138.522226,
-      "value_eur": 1023.22,
-      "current_price_eur": 141.738145,
-      "current_price_local": 154.089996,
+      "value_eur": 1058.94,
+      "current_price_eur": 146.686614,
+      "current_price_local": 159.389999,
       "currency": "USD",
-      "return_pct": 0.02321591,
+      "return_pct": 0.05893919,
       "status": "GROEN"
     },
     {
@@ -180,11 +193,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 21.75014,
-      "value_eur": 944.79,
-      "current_price_eur": 20.549226,
-      "current_price_local": 22.34,
+      "value_eur": 1010.0,
+      "current_price_eur": 21.967561,
+      "current_price_local": 23.870001,
       "currency": "USD",
-      "return_pct": -0.05521407,
+      "return_pct": 0.00999633,
       "status": "GROEN"
     },
     {
@@ -193,11 +206,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 82.162113,
-      "value_eur": 1003.11,
-      "current_price_eur": 82.417664,
-      "current_price_local": 89.599998,
+      "value_eur": 1046.4,
+      "current_price_eur": 85.974423,
+      "current_price_local": 93.419998,
       "currency": "USD",
-      "return_pct": 0.00311033,
+      "return_pct": 0.04639985,
       "status": "GROEN"
     },
     {
@@ -206,11 +219,11 @@
       "date": "2026-11-30",
       "invested_eur": 1000.0,
       "buy_eur": 31.085282,
-      "value_eur": 1009.05,
-      "current_price_eur": 31.366755,
-      "current_price_local": 234.399994,
+      "value_eur": 1021.51,
+      "current_price_eur": 31.753805,
+      "current_price_local": 237.300003,
       "currency": "DKK",
-      "return_pct": 0.00905488,
+      "return_pct": 0.02150611,
       "status": "GROEN"
     }
   ],
@@ -256,23 +269,15 @@
       "portfolio": -0.004651,
       "sp500": -0.00606039,
       "world": 0.00228654
-    }
-  ],
-  "pending_orders": [
+    },
     {
-      "id": "BUY-2026-12-08-PGY",
-      "ticker": "PGY",
-      "company": "Pagaya Technologies",
-      "side": "BUY",
-      "signal_date": "2026-12-08",
-      "initial": false,
-      "oi20_baseline": {
-        "last_reviewed_fiscal_end": "2025-12-31",
-        "last_reviewed_model": "Penman New Style - PGY 2025*.numbers",
-        "last_reviewed_oi": 263.83
-      }
+      "date": "2026-12-09",
+      "portfolio": 0.01510481,
+      "sp500": -0.00502794,
+      "world": 0.00324449
     }
   ],
+  "pending_orders": [],
   "transactions": [
     {
       "id": "BUY-2026-11-27-1INN.DE",
@@ -483,6 +488,20 @@
       "fx_per_eur": 174.49899292,
       "amount_eur": 1000.0,
       "reason": ""
+    },
+    {
+      "id": "BUY-2026-12-08-PGY",
+      "ticker": "PGY",
+      "company": "Pagaya Technologies",
+      "side": "BUY",
+      "date": "2026-12-09",
+      "signal_date": "2026-12-08",
+      "shares": 70.148626666,
+      "price_local": 15.489999771,
+      "currency": "USD",
+      "fx_per_eur": 1.086602211,
+      "amount_eur": 1000.0,
+      "reason": ""
     }
   ],
   "methodology": {
@@ -511,6 +530,27 @@
       "3798.T": "JPY",
       "PGY": "USD"
     }
+  },
+  "buy_marketcap_checks": {
+    "BUY-2026-12-08-PGY": [
+      {
+        "order_id": "BUY-2026-12-08-PGY",
+        "ticker": "PGY",
+        "signal_date": "2026-12-08",
+        "checked_on": "2026-12-10",
+        "decision": {
+          "action": "BUY",
+          "status": "GROEN",
+          "execution_date": "2026-12-09",
+          "execution_marketcap_m": 1301.588736,
+          "max_buy_marketcap_m": 3619.9849999999997,
+          "model_currency": "USD",
+          "yield_live": 0.26935755754885526,
+          "premium_live": -0.6042349866712319,
+          "growth_test": "PASS"
+        }
+      }
+    ]
   },
   "warnings": []
 }
