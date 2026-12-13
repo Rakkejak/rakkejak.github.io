@@ -6,8 +6,8 @@
     "value_eur": 15852.17,
     "equity_eur": 15852.17,
     "cash_eur": 0.0,
-    "return_pct": -0.0086773,
-    "twr_pct": -0.00591803,
+    "return_pct": -0.00867731,
+    "twr_pct": -0.00591804,
     "xirr_pct": null,
     "sp500_value_eur": 15623.63,
     "world_value_eur": 15725.47,
@@ -25,10 +25,10 @@
       "invested_eur": 1000.0,
       "buy_eur": 41.0,
       "value_eur": 873.17,
-      "current_price_eur": 35.8,
-      "current_price_local": 35.8,
+      "current_price_eur": 35.799999,
+      "current_price_local": 35.799999,
       "currency": "EUR",
-      "return_pct": -0.12682927,
+      "return_pct": -0.12682929,
       "status": "GROEN"
     },
     {
@@ -104,9 +104,9 @@
       "buy_eur": 1.67876,
       "value_eur": 898.25,
       "current_price_eur": 1.507946,
-      "current_price_local": 16.14,
+      "current_price_local": 16.139999,
       "currency": "NOK",
-      "return_pct": -0.10175,
+      "return_pct": -0.10175003,
       "status": "GROEN"
     },
     {
@@ -284,7 +284,7 @@
     },
     {
       "date": "2026-12-11",
-      "portfolio": -0.00591803,
+      "portfolio": -0.00591804,
       "sp500": -0.02237977,
       "world": -0.0152889
     }
